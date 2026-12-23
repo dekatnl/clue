@@ -1,5 +1,5 @@
 <!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ALIBI</title><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#101416">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>ALIBI</title><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#101416">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#090c0e;color:#f6eee0;font:16px/1.48 system-ui}#app{background:#101416;margin:auto;max-width:760px;height:100vh;height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:9px}header,nav{padding:5px 16px;flex:none;border-bottom:1px solid #ffffff19}header{font:22px Georgia;letter-spacing:5px}main{overflow:auto;flex:1;padding:18px;overscroll-behavior:contain}
@@ -31,7 +31,8 @@ dialog::backdrop{background:#000a}dialog button{margin-top:10px}dialog h2{margin
 @media(max-height:500px){#desk .tools{padding:1px}#desk .tools button{min-height:40px}#guide{padding:1px}}
  .intro .daybtn{background:#141c20ef;text-align:center;border-color:#bc955e65}.intro button{margin:5px 0}.credential{border:1px solid #9a794f;border-radius:15px;background:repeating-linear-gradient(130deg,#ffffff03 0 1px,transparent 1px 5px),linear-gradient(115deg,#273738,#11191c);padding:19px;margin:16px 0;overflow-wrap:anywhere}.credential h2{margin:15px 0;font-size:30px}.points{display:flex;justify-content:space-between;gap:6px;margin:7px 0}.points span:last-child{color:#e4be84}.bar{height:6px;background:#060b0c;border-radius:6px;overflow:hidden;margin:13px 0}.bar i{display:block;height:100%;background:#dfb46f}.metric,.award{border:1px solid #ffffff17;background:#192023;border-radius:12px;padding:13px}.metric small{font-size:10px}.award{margin:9px 0;font-size:14px;color:#c5cccb}.award svg{flex:none;margin:0;filter:grayscale(1);opacity:.52}.award.won svg{filter:none;opacity:1}.award.won{border-color:#ad8956}.award h3{color:white}.award:not(.won) small{color:#b4bdbe}summary{cursor:pointer;padding:12px 0}
 .photobtn{padding:0;overflow:hidden;border:0;background:#121719}.photobtn img{aspect-ratio:1.75;object-fit:cover}.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo img{aspect-ratio:1}.duo small{text-align:center}.switch,.shortlist{display:flex;gap:8px;align-items:center}.switch button{width:48px;text-align:center;font-size:26px;padding:4px}.switch span{flex:1;font:19px Georgia}.switch img{width:54px}.shortlist{display:grid;grid-template-columns:1fr 1fr}.shortlist button{margin:0;font-size:14px;padding:9px}.chosen{border-color:#e4be84}.caption{font-size:13px;text-align:center;color:#bdc4ca}.magnify{padding:9px}.enlarge{overflow:auto;max-height:62dvh;overscroll-behavior:contain}.enlarge img{width:185%;max-width:none}.phone{margin:15px auto;background:#0d1419;border:4px solid #49545c;border-radius:22px;padding:16px;font-size:14px}.phone p{background:#263743;padding:10px;border-radius:10px;color:white}.phone p:nth-child(even){background:#205744}.paper .points span:last-child{color:#52341a}.paper.letter{font:italic 20px/1.6 'Snell Roundhand','Segoe Print',Georgia,serif}.monitor{position:relative}.monitor span{position:absolute;top:10px;left:8px;background:#000a;color:white;font:14px monospace;padding:4px;pointer-events:none}.tracepic img{aspect-ratio:1;max-height:245px;object-fit:contain}
-.interview{padding:0 16px 16px}.interview .profile{display:flex;gap:14px;align-items:center;margin-bottom:12px}.profile h2{margin:5px 0;font-size:24px}.profile small{font-size:10px;letter-spacing:1px}.mug{width:37%;max-width:170px;aspect-ratio:1;border-radius:10px;flex-shrink:0;background-size:408% 408%;background-repeat:no-repeat;box-shadow:0 0 0 1px #ffffff25}.mug img{height:100%;object-fit:cover}.emotion{font-size:14px;color:#edc58e;display:inline-block;background:#d3a46912;border:1px solid #d3a46944;border-radius:40px;padding:4px 10px;margin-top:8px}.interview .quote{margin:8px 0 12px;font-size:19px}.talktabs{display:flex;position:sticky;top:0;background:#101416;gap:5px;z-index:2}.talktabs button{padding:8px 3px;text-align:center;font-size:13px;border-radius:8px}.interview .return{display:flex;gap:8px}.return button{background:none;border:none;color:#edc58e;font-size:14px;padding:4px;margin:3px 0}.return button:last-child{text-align:right}.talktabs .gold{background:#e2bf8b}.interview .casefile{font-size:14px;color:#b9c5c6}.interview .box{padding:12px}.talkfile img{width:65px;height:65px;object-fit:cover}.interview details{margin:10px 0}.interview summary{color:#ecc895}.remark{margin:6px 0 10px;font:italic 16px/1.35 Georgia;color:#b3bebe}.record{border-top:1px solid #ffffff25;padding:15px 0}.interview .record small{letter-spacing:.8px}.compact{padding:0}.talkfile span{flex:1}.talkfile{gap:12px}.interview button{min-height:46px}@media (max-height:490px){.profile .mug{width:85px}.interview .profile{margin:0}.interview .return button{min-height:36px}}
+.interview{padding:0 16px 16px}.interview .profile{display:flex;gap:14px;align-items:center;margin-bottom:12px}.profile h2{margin:5px 0;font-size:24px}.profile small{font-size:10px;letter-spacing:1px}.mug{width:37%;max-width:170px;aspect-ratio:1;border-radius:10px;flex-shrink:0;background-size:408% 408%;background-repeat:no-repeat;box-shadow:0 0 0 1px #ffffff25}.mug img{width:100%;height:100%;object-fit:cover}.emotion{font-size:14px;color:#edc58e;display:inline-block;background:#d3a46912;border:1px solid #d3a46944;border-radius:40px;padding:4px 10px;margin-top:8px}.interview .quote{margin:8px 0 12px;font-size:19px}.talktabs{display:flex;position:sticky;top:0;background:#101416;gap:5px;z-index:2}.talktabs button{padding:8px 3px;text-align:center;font-size:13px;border-radius:8px}.interview .return{display:flex;gap:8px}.return button{background:none;border:none;color:#edc58e;font-size:14px;padding:4px;margin:3px 0}.return button:last-child{text-align:right}.talktabs .gold{background:#e2bf8b}.interview .casefile{font-size:14px;color:#b9c5c6}.interview .box{padding:12px}.talkfile img{width:65px;height:65px;object-fit:cover}.interview details{margin:10px 0}.interview summary{color:#ecc895}.remark{margin:6px 0 10px;font:italic 16px/1.35 Georgia;color:#b3bebe}.record{border-top:1px solid #ffffff25;padding:15px 0}.interview .record small{letter-spacing:.8px}.compact{padding:0}.talkfile span{flex:1}.talkfile{gap:12px}.interview button{min-height:46px}@media (max-height:490px){.profile .mug{width:85px}.interview .profile{margin:0}.interview .return button{min-height:36px}}
+.cctv{position:relative;background:black;border:2px solid #474f50;border-radius:8px;overflow:hidden}.cctv>img{filter:grayscale(1) brightness(.74);height:225px;object-fit:cover}.cctv aside{position:absolute;top:8px;left:8px;background:#000b;font:13px monospace;padding:6px}.cctv footer{position:absolute;bottom:8px;left:8px;display:flex;gap:6px}.cctv footer img{width:88px;border-radius:2px;border:1px solid white;filter:grayscale(1)}.frames{display:flex;gap:6px}.frames button{text-align:center;padding:6px}.intro .daybtn{background:#121d21ed}.intro{gap:4px}header button{min-width:55px}main details{margin:12px 0}
 </style><div id="app"></div><script>
 const names=['Victor van Loon','David Vos','Elise Dekker','Sara Meer','Arthur Smit','Lucas Bos','Mara Jansen','Nora de Wit','Simon Kok','Felix Visser','Clara Klein','Lou Brand','Erik Kuiper','Max van Dijk','Eva Prins','Iris van Rijn'],
 rooms=['Bibliotheek','Eetzaal','Keuken','Wintertuin','Wijnkelder','Werkkamer','Trappenhal','Muziekkamer'],
@@ -61,19 +62,19 @@ Vergiftigde bonbon|Het gif zat alleen in de pralinévulling op het zilverpapier.
 Vergiftigde thee|Gif in de warme drank en in het gebruikte zakje met jasmijnblad.`)){weapons.push(a);marks.push(b)}
 for(let [a,b] of pairs(`Auteursrecht|Mijn roman verschijnt volgende week. Nu dreigde iemand anders mijn naam van de omslag te halen.
 Verzekeringsgeld|Bij overlijden krijg ik genoeg uitgekeerd om mijn schulden in één keer af te lossen.
-Ontslag|Na twintig jaar trouwe dienst lag er een ontslagbrief op mijn bord.
+Ontslag|Na jaren trouwe dienst lag er een ontslagbrief op mijn bord.
 Huisuitzetting|Ons huurcontract is opgezegd. Mijn gezin staat over een week op straat.
 Politieke macht|Morgen was de stemming. Zonder mijn enige tegenkandidaat zou ik de partij leiden.
 Vervalsing|Die handtekening onder de koopakte heb ik nagemaakt. Er was al een expert gebeld.
 Familiegeheim|Niemand mag weten wie mijn echte vader is. Vanavond zou de familie het horen.
-Bedrijfsovername|Eén stem hield de verkoop van mijn bedrijf tegen. Die stem zat vanavond aan het hoofd van de tafel.
+Bedrijfsovername|Eén stem hield de verkoop van mijn bedrijf tegen. Die stem zat vandaag aan het hoofd van de tafel.
 Kunstroof|Het gestolen schilderij hangt bij mij thuis. Ik kreeg tot middernacht om het terug te brengen.
 Bescherming van een vriend|Mijn beste vriend zou morgen vals beschuldigd worden. Ik had beloofd dat te voorkomen.
 Sportverbod|Ik zou levenslang van wedstrijden worden uitgesloten. Mijn beroep lag bij het slachtoffer.
 Verbroken verloving|Drie dagen voor ons huwelijk kreeg ik mijn ring terug. Voor het hele gezelschap.
 Sloopplannen|Ons oude dorpshuis moest plaatsmaken voor een hotel. Alleen de handtekening van de eigenaar ontbrak nog.
 Wetenschappelijk bedrog|Ik had onderzoeksgegevens verzonnen. De redactie zou morgen de echte cijfers krijgen.`)){motives.push(a);conf.push(b)}
-conf[1]='Ik betaalde al maanden zwijggeld. Vanavond werd het bedrag verdubbeld.'
+conf[1]='Ik betaalde al maanden zwijggeld. Nu moest ik ineens dubbel betalen.'
 const routes=pairs(`De blinde hoek|Cameralog|Drie gasten ontbreken op de groepsbeelden tijdens het delict. De anderen zijn continu in beeld.|Manchet|De dader bleef op de vlucht aan een spijker haken. De vezels zijn van|een blauwe jas|een groene jas|een rode jas|jas
 De reservesleutel|Sleutelregister|Het slot is intact. Alleen deze gasten hadden een sleutel van de afgesloten vleugel.|Afdruk|De dader stapte als enige door de verse was bij de uitgang. Het profiel hoort bij|laarzen|sportschoenen|lakschoenen|schoeisel
 De laatste oproep|Telefoonlijst|Het slachtoffer liet alleen de laatste beller binnen. Het interne nummer hoort bij deze drie gasten.|Geluidsfragment|Op de opname noemt het slachtoffer vlak voor de aanval de dader expliciet iemand met|een vlinderdas|een stropdas|een sjaal|halsaccessoire
@@ -89,7 +90,7 @@ const openings=pairs(`Laat me even terugdenken.|Ik wil precies zijn.|Geef me een
 Hoe vaak moet ik dit nog zeggen?|Vooruit dan.|Kunnen we opschieten?|Laten we het kort houden.
 Mag de deur dicht?|Ik praat niet graag in gezelschap.|Ik vind dit moeilijk.|Ik durfde het eerder niet te zeggen.
 Wie heeft u dat verteld?|Neemt u dit op?|Dat blijft tussen ons, toch?|Hoe komt u daarbij?
-Wilt u ook koffie?|Natuurlijk, ik help graag.|Gaat u zitten.|Ik hoop dat u hier iets aan hebt.
+Ik zal het uitleggen.|Natuurlijk, ik help graag.|Gaat u zitten.|Ik hoop dat u hier iets aan hebt.
 Noteer dit alstublieft letterlijk.|Voor de volledigheid.|Ik zal kort zijn.|Voor zover ik weet, klopt het volgende.
 Wat een afschuwelijke avond.|Het voelt zo leeg hier.|Ik wou dat ik thuis was gebleven.|Het heeft allemaal weinig zin meer.
 Mijn reputatie staat op het spel.|Ik heb niets te verbergen.|Ik ben gewend dat mensen naar mij luisteren.|U kunt mijn woord vertrouwen.
@@ -99,6 +100,150 @@ Ik houd mijn privéleven liever voor mezelf.|Als het echt moet.|Meer wil ik er n
 Wat denkt u wel van mij?|Daar gaan we weer.|Ik heb er genoeg van.|Dit gaat wel erg ver.`)
 const secrets='Ik had een fles uit de kelder meegenomen.|Ik heb een vaas gebroken.|Ik las de post van de buren.|Ik heb de pianist om geld gevraagd.|Ik heb mijn uitnodiging zelf gedrukt.|Ik was op zoek naar een verloren trouwring.|Ik had een afspraak met een ex.|Ik belde stiekem een journalist.|Ik heb bij het kaarten valsgespeeld.|Mijn diploma is nep.|Ik had de auto van de portier geleend.|Ik had een weddenschap verloren.|Ik heb het gastenboek beklad.|Ik was hier om voor de krant te schrijven.|Ik had een hond naar binnen gesmokkeld.|Ik heb de taart laten vallen.|Ik had een rekening verstopt.|Ik ben hier onder een artiestennaam.|Ik wilde een ruzie met mijn zus vermijden.|Ik heb een gesprek afgeluisterd.|Ik zocht een oude liefdesbrief.|Ik moest mijn schuldeiser ontlopen.|Ik had mijn baan opgezegd.|Ik had de kok beledigd.|Ik ben door het raam geklommen voor een foto.|Ik wilde mijn familie verrassen.|Ik belde over een geheime verkoop.|Ik heb de bloemen uit de tuin geplukt.|Ik ben bang voor onweer.|Ik had het servies beschadigd.|Ik was een cadeau aan het verbergen.|Ik schreef een anonieme recensie.|Ik had een valse naam opgegeven bij de receptie.|Ik was zonder toestemming aan het filmen.|Ik heb de menukaart verwisseld.'.split('|')
 const relations='We zaten samen op school.|Onze families kennen elkaar al jaren.|We hebben maanden samen aan de veiling gewerkt.|We woonden ooit naast elkaar.|We speelden jarenlang in hetzelfde orkest.|We waren samen lid van de roeivereniging.|We deelden een kantoor in Utrecht.|We kenden elkaar van de gemeenteraad.|We ontmoetten elkaar op een reis door Italië.|We organiseerden samen een inzamelingsactie.|We aten elke vrijdag samen.|We zaten in hetzelfde bestuur.'.split('|')
+const modes=['Instap','Rechercheur','Expert'],pickOne=a=>a[pick(a.length)]
+const stories=pairs(`De laatste bieding|Tijdens een besloten veiling wordt een lot ingetrokken. Nog voor de veilingmeester kan uitleggen waarom, verdwijnt de eigenaar van het podium.|De kopers eisen hun aanbetaling terug.|Veilingmeester|De biedlijsten liggen in de kluis. Niemand mag nog een bod wijzigen.
+Het ontbrekende deel|Een restaurateur vindt een tweede handtekening onder een doek uit de familiecollectie. De rondleiding wordt abrupt afgebroken.|Een expert wacht met een verzegeld rapport.|Restaurateur|Ik heb de lijst losgemaakt. De tweede naam is nu duidelijk leesbaar.
+De stilte na de repetitie|Een kwartet repeteert voor een herdenkingsconcert. Halverwege het tweede deel stopt de dirigent. De eregast is nergens te vinden.|Op de lessenaar ligt een onvoltooide opdracht.|Dirigent|De solist staat klaar. Als we nu beginnen halen we het laatste deel nog.
+Onder voorbehoud|Zes gasten komen bijeen voor de verkoop van Westerhage. Bij het voorlezen van de voorwaarden blijkt de laatste pagina te ontbreken.|De notaris weigert de overdracht te tekenen.|Notaris|De akte blijft bij mij tot alle pagina’s terecht zijn.
+Het familiearchief|De familie opent voor het eerst in veertig jaar een verzegelde kist. Eén van de gasten herkent onmiddellijk het schrift op de brieven.|De beheerder legt de sleutel in bewaring.|Archivaris|Er ontbreken drie stukken uit de inventaris. Ik laat de dozen opnieuw tellen.
+Buiten beeld|Een documentaireploeg neemt interviews op over het verleden van het landgoed. Een gast breekt het gesprek af en eist de opname op.|De geluidsman levert een kopie in.|Producent|De opname staat veilig. Niemand kan het origineel nog wissen.
+Een lege stoel|Bij de uitreiking van een cultuurprijs blijft de stoel van de juryvoorzitter leeg. Een assistent gaat op zoek.|De winnaar is nog niet bekendgemaakt.|Secretaris|De stemmen zijn opnieuw geteld. De uitslag blijft voorlopig geheim.
+Het proefmenu|Een besloten proeverij begint met een onverwachte wijziging van de tafelschikking. De keuken krijgt opdracht de volgende gang uit te stellen.|Het personeel wacht op een teken van de gastheer.|Chef|De keuken blijft open. Bel me zodra de gasten weer aan tafel mogen.
+Een kwestie van eer|De finale van een schaaktoernooi wordt stilgelegd na een klacht over vals spel. De arbiter verlaat de zaal om een verklaring op te nemen.|De stukken staan nog op het bord.|Arbiter|Ik heb beide spelers gesproken. Ik wil het verslag persoonlijk afgeven.
+De generale|Een toneelgezelschap repeteert een familiedrama in het landhuis. Bij de laatste scène klinkt een echte kreet uit de gang.|De regisseur stuurt iedereen naar de uitgang.|Regisseur|De spelers wachten buiten de zaal. Ik wil eerst weten wat er aan de hand is.
+De besloten raad|Een stichting vergadert over een schenking aan het dorp. De stemming eindigt gelijk en de voorzitter schorst de vergadering.|Een van de stembriefjes is onleesbaar.|Penningmeester|De bank heeft de betaling gepauzeerd tot we een besluit hebben.
+Het laatste negatief|Een fotograaf presenteert nooit eerder vertoonde beelden van Westerhage. Na de eerste projectie wordt de stroom van de projector gehaald.|Een lege diadoos staat op de voorste rij.|Fotograaf|Ik heb de negatieven bij me. De kopieën blijven hier.`)
+const bonds=pairs(`We huurden samen een atelier.|Na een ruzie over de huur hebben we het contract opgezegd.
+We zaten in hetzelfde roeiteam.|Na een aanvaring gaf iedereen ons de schuld.
+Onze families zijn al jaren bevriend.|We zien elkaar nog elke feestdag.
+We delen een volkstuin.|Over de verdeling van de oogst worden we het nooit eens.
+We werkten allebei voor de vorige eigenaar.|Bij het faillissement verloren we op dezelfde dag onze baan.
+We waren jarenlang buren.|Er loopt nog een conflict over de erfgrens.
+We organiseren samen benefietconcerten.|We hebben net ontdekt dat de kas niet klopt.
+We reisden samen door Portugal.|Sinds die reis hebben we nauwelijks contact.
+We leenden elkaar vroeger geld.|Er staat nog één schuld open.
+We volgden dezelfde opleiding.|We solliciteerden onlangs naar dezelfde functie.
+We speelden samen in een orkest.|We oefenden vroeger iedere zondag.
+We beheerden samen een vakantiehuis.|We zijn het oneens over de verkoop.`)
+const riddles=pairs(`Ik draag vele ruggen zonder ooit te buigen.|Wie in mij verdwijnt, reist zonder op te staan.|Ik ken elk verhaal maar vertel er zelf geen.
+Een veld dat men dekt en na afloop opvouwt.|Men telt mijn delen en vreest mijn scherven.|Ik bewaar wat pas bij de volgende gang weer nodig is.
+Ik draag de snijwonden van de kok.|Mijn mond gaat open aan een scharnier.|Ik slik water maar houd de resten tegen.
+Mijn bewoners drinken door hun voeten.|Op de grens tussen binnen en buiten vang ik het eerste licht.|Wie hier samen uitrust deelt één rug.
+Hier slapen jaargangen op hun zij.|Mijn houten ribben reizen mee met de oogst.|Hier wordt geoordeeld na één slok.
+Een werkplek waar een handtekening een fortuin kan kosten.|Trek mij naar je toe om mijn buik te zien.|Hier belanden de woorden die niemand mocht lezen.
+Neem mij één keer en je staat hoger.|Ik draag mouwen zonder armen.|Mijn lengte dempt de komst van bezoekers.
+Ik heb toetsen maar open geen slot.|Ik stuur een heel orkest zonder te bewegen.|Ik draag de speler zonder zelf een noot te raken.
+De laatste halte van een bril voor de nacht.|Ik reis mee en blijf in de kamer als jij vertrekt.|Ik bewaar de afdruk van een droom.
+Mijn punt draagt krijt maar schrijft geen cijfer.|Hier groeit de voorsprong zonder dat iemand beweegt.|Mijn groene veld kent geen gras.
+Mijn blik blijft hier als de bezoeker vertrekt.|Ik maak een ander groter en blijf zelf onderaan.|Mijn doorzichtige huid houdt nieuwsgierige handen tegen.
+Ik vervoer mensen die niet sturen.|Mijn bewoners draaien, knijpen en slaan.|Til mij op om het hart van de wagen te zien.`)
+const clues=['een scheurtje in het zegel','een spoor van zilverpoeder','een natte hoek van een brief','een streep blauwe was','een losse draad','een vlek van rode inkt']
+const where=r=>(r==11?'het ':'de ')+rooms[r].toLowerCase()
+function fresh(level=1){
+ // a = alleen door spoor 1 uitgesloten, b = alleen door spoor 2, e = door beide (of door het cameraalibi op Expert)
+ let z=make(),[a,b,c,d,e]=mix(ids(6).filter(i=>i!=z.k)),u=mix(ids(6)),alt=mix(ids(12).filter(n=>n!=z.r)),step=pickOne([3,5,7,9]),center=pick(3),story=pick(12)
+ let base=1140+pick(23)*10 // aanval tussen 19.00 en 22.40 uur
+ let expert=level==2,extra=expert?[e]:[]
+ let groups=[mix([z.k,b,c,d,...extra]),mix([z.k,a,c,d,...extra])]
+ let missing=groups.map(g=>mix(g).slice(0,level))
+ // Op elk beeld staan twee gasten die na de sporen nog verdacht zijn. Alleen het juiste tijdstip wijst dus de dader aan.
+ let pass=expert?[c,e]:[c,d],decoys=mix(pass.map(i=>[z.k,i])),n=0
+ let frames=ids(3).map(i=>({room:alt[i],people:mix(i==center?pass:decoys[n++])}))
+ let trap=[-step,step].filter(v=>frames[center-v/step]),drift=level==0?0:pick(5)<3?pickOne(trap):pickOne([-6,-4,-2,2,4,6].filter(v=>v%step))
+ let delay=pickOne([4,6,8,11,13]),pace=pickOne([5,10,15]),t=1+pick(4),clock=ids(6).map(i=>fmt(base+pace*(i-t)))
+ let pair=[],bond=[],pool=mix(ids(bonds.length))
+ for(let i=0;i<6;i+=2){pair[u[i]]=u[i+1];pair[u[i+1]]=u[i];bond[u[i]]=bond[u[i+1]]=pool[i/2]}
+ let places=mix(alt.slice(3)),lie=pickOne(ids(3).filter(i=>i!=center))
+ for(let i of pass)places[i]=alt[center]
+ places[z.k]=alt[lie] // de dader noemt een plek waar hij wel was, maar op een ander moment
+ let moved=level>0,locations=moved?mix(ids(12)).slice(0,8):z.locations,sender=stories[story][3]
+ let job=[...z.job.slice(0,6).filter(v=>v!=sender),...z.job.slice(6).filter(v=>v!=sender)]
+ return {...z,v18:true,v19:true,level,story,base,clock,t,step,center,frames,missing,pair,bond,delay,places,lie,moved,locations,job,extra:d,groups,fiber:groups[0],falsehood:mix([z.k,a,b,c,d,e]),drift,notice:pick(5),reason:pick(4),variant:mix(ids(12)),codes:ids(12).map(()=>mix(ids(3))),attempts:{},seenNews:0,arrival:step*3+14+pick(12),lead:pick(3)}
+}
+const sceneTraces=['Tussen de vingers zit een schilfer goudleer van een boekband. Op de mouw ligt stof van oud papier.','In de wang staat het damastpatroon van een tafelkleed. Op de mouw zitten broodkruimels en een spat jus.','Op de rug zit bloem. In de zoom hangt de geur van bakvet en op de elleboog zit roet van een fornuis.','Aan de schoenen kleeft potgrond. In de kraag zit een stuk van een palmblad en de stof is klam.','Op de schouders ligt gruis van een bakstenen gewelf. In de manchet zit kurk en schimmel van oude flessen.','Op de vingers zit verse inkt. Aan de mouw hangt een paperclip met een hoekje briefpapier.','Op de knieën zitten vezels van een rode loper. De blauwe plekken liggen op gelijke afstand, als treden.','In de vuist zit een snipper met notenbalken. Op de mouw zit een veeg zwarte lak en een vezel hamervilt.','In het haar zitten donsveertjes. Aan een knoop hangt een draad van een gordijn rond een hemelbed.','Op de handpalmen zit blauw krijt. In de stof zitten groene wolvezels van een strak gespannen laken.','Onder de nagels zit bladgoud van een lijst. Op de mouw kleeft een kaartje met een titel en een jaartal.','In de zoom van de kleding zit motorolie. Aan de zolen kleven stro en gruis van straatklinkers.']
+function fmt(m){m=(m+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+'.'+String(m%60).padStart(2,'0')}
+const story=()=>stories[s.story],nowAt=n=>fmt(s.base+n),atFrame=j=>nowAt(s.drift+(j-s.center)*s.step)
+function meeting(){
+ let who=names[s.v],place=['Een medewerker','De beheerder','Een van de beveiligers','Een schoonmaker','De portier'][s.notice]
+ let a=[place+' vindt '+who+' levenloos en slaat alarm.', 'De meldkamer krijgt een kort bericht van het landgoed. “Stuur iemand. '+who+' is dood.”', 'Wanneer de politie aankomt, heeft de arts de dood van '+who+' al vastgesteld.',place+' belt de politie. Het slachtoffer blijkt '+who+' te zijn.'][s.reason]
+ return story()[1]+' '+story()[2]+'</p><p>'+a+' De zes gasten zijn de enige verdachten.'
+}
+function eventCount(){return Number(has(0)||has(6))+Number((has(0)||has(6))&&(s.lab.length>=4||s.asked.length>=5))}
+function news(){
+ let count=eventCount()
+ if(!count)return ''
+ let diff=s.drift?'De cameraklok loopt '+Math.abs(s.drift)+' minuten '+(s.drift>0?'voor':'achter')+' op de telefoon.':'De cameraklok staat gelijk met de telefoon.'
+ let first=['De technicus heeft beide klokken getest.','De portier vond het onderhoudsrapport.','Een testoproep maakt de tijdcorrectie duidelijk.'][s.lead]
+ return box(tag('Nieuw onderzoek · Tijdcontrole')+first+' '+diff)+(count==2?box(tag('Nagekomen verklaring')+(s.level==2?'Een agent heeft een tijdgestempelde video ontvangen. De vaste contactpersoon van '+name(s.pair[s.extra])+' was tijdens de aanval elders. Vraag deze gast via “Met wie hebt u een band?” wie dat is.':'De portier heeft de toegangslog gecontroleerd. De twee personen op het juiste beeld bleven tot na de aanval in die ruimte.')):'')
+}
+function phone(){
+ let sender=story()[3],a=nowAt(-s.delay),v=names[s.v].split(' ')[0]
+ let line=['Bel de arts. De sensor van '+v+' gaf precies '+s.delay+' minuten na mijn vorige oproep alarm.','De meldkamer heeft het bevestigd. Tussen het begin van mijn eerste gesprek en de aanval zaten '+s.delay+' minuten.','Mijn eerste oproep staat nog in de lijst. Tel vanaf dat moment '+s.delay+' minuten vooruit voor het tijdstip van de aanval.'][s.lead]
+ if(s.lead==1)line='Het alarm werd '+s.delay+' minuten voordat ik nu terugbel geactiveerd. Ik heb de tijd bij de meldkamer gecontroleerd.'
+ if(s.lead==2)line='Ik heb de beide tijdstippen gecontroleerd. De aanval was precies halverwege deze twee gesprekken.'
+ let b=s.lead==1?nowAt(s.delay):s.lead==2?nowAt(s.delay):nowAt(s.arrival)
+ return '<div class="phone">'+tag('Portier · Gesprekslog')+'<h3>'+sender+'</h3>'+box((s.lead==1?nowAt(-s.step*2):a)+' · Eerste gesprek')+'<p>'+story()[4]+'</p>'+box(b+' · Teruggebeld')+'<p>'+line+'</p></div>'
+}
+function cam(){
+ let j=s.frame??0,f=s.frames[j]
+ return '<div class="cctv">'+img('r'+(f.room+1))+'<aside>REC  '+atFrame(j)+' · '+rooms[f.room]+'</aside><footer>'+f.people.map(n=>face(s.p[n])).join('')+'</footer></div><div class="frames">'+ids(3).map(n=>btn(atFrame(n),'s.frame='+n+';show(pg,x,true)',n==j?'gold':'')).join('')+'</div><p>De twee gezichtsuitsneden horen bij de gekozen opname. Alleen wie precies op het moment van de aanval in beeld is, heeft een sluitend alibi. De andere opnamen bewijzen niets. Vergelijk de gezichten met de verhoorkamer.</p>'+go('Bekijk gasten','people')
+}
+function modernResult(i){
+ return ['Het alarm van het slachtoffer markeert het moment van de aanval. De portier heeft twee gesprekken vrijgegeven.',s.moved?'Het slachtoffer is na de aanval verplaatst. De kleding bewaart sporen van de plek waar het gebeurde. '+sceneTraces[s.r]+' Dat hoeft geen ruimte te zijn die je hebt doorzocht.':'Het sporenpatroon bewijst dat de aanval plaatsvond in '+where(s.r)+'.',marks[s.w],introTrace[typeOf(3)],introTrace[typeOf(4)],'De verzekering dekt voorwerpen uit de collectie. Eten en drinken vallen erbuiten.','Drie camera’s bewaren elk één opname. Gebruik de tijdcorrectie uit het dossier.','Zes persoonlijke brieven zijn aangetroffen. Vraag iedere gast naar het alibi en leg het rapport voor om de brief samen te openen.'][i]}
+function explain(){
+ let remaining=ids(6).filter(j=>s.groups.every(g=>g.includes(j)))
+ return box(tag('Reconstructie')+['De '+story()[3].toLowerCase()+' belde om '+nowAt(-s.delay)+'. De aanval volgde '+s.delay+' minuten later.', 'De aanval was '+s.delay+' minuten voor de tweede oproep van '+nowAt(s.delay)+'.','Halverwege '+nowAt(-s.delay)+' en '+nowAt(s.delay)+' is het '+time()+'.'][s.lead]+' De cameraklok gaf toen '+atFrame(s.center)+' aan.'+
+ '<p>Beide sporen laten '+list(remaining)+' als mogelijkheid open. Op het beeld uit '+where(s.frames[s.center].room)+' herken je '+list(s.frames[s.center].people)+'. '+(s.level==2?name(s.extra)+' had ook een bevestigd alibi. ':'')+'Daarmee blijft alleen '+name(s.k)+' over.</p>'+(s.v19?'<p>'+name(s.k)+' zei bij '+where(s.places[s.k])+' te zijn geweest. Dat klopte, maar '+Math.abs(s.lie-s.center)*s.step+' minuten '+(s.lie<s.center?'vóór':'na')+' de aanval.</p>':'')+(s.moved?'<p>'+sceneTraces[s.r]+' Dat past alleen bij '+where(s.r)+'.</p>':''))
+}
+function testimony(i,j){
+ let n=s.pair[i],other=name(n),b=bonds[s.bond[i]],p=where(s.places[i]),a=s.variant[i],v=names[s.v].split(' ')[0],tone=s.tone[i*10+j]
+ let storiesHere=['Ik zocht een stopcontact bij '+p+' om mijn telefoon op te laden.','Ik stond bij '+p+' te wachten tot ik mijn chauffeur aan de lijn kreeg.','Ik had hoofdpijn en ben naar '+p+' gelopen om even alleen te zijn.','Ik dacht dat ik mijn bril bij '+p+' had laten liggen. Daar ben ik gaan zoeken.','Ik was bij '+p+'. Ik wilde even iemand opbellen zonder publiek.','Ik ben naar '+p+' gelopen om een bericht te lezen dat ik net had ontvangen.','Ik hoorde voetstappen bij '+p+' en ben gaan kijken.','Ik hielp een medewerker de weg naar '+p+' te vinden.','Ik stond bij '+p+' met een glas water. Ik voelde me licht in mijn hoofd.','Ik was bij '+p+' om een afspraak voor morgen te verzetten.','Ik had een rustig plekje gevonden bij '+p+' om mijn aantekeningen te ordenen.','Ik probeerde bij '+p+' verbinding te krijgen met het draadloze netwerk.']
+ if(j==0)return storiesHere[a]
+ if(j==1)return [other+' is mijn vaste contactpersoon. ','Ik heb '+other+' als contactpersoon opgegeven. ','Mijn contactpersoon is '+other+'. '][a%3]+b[0]+' '+b[1]
+ if(j==5)return s.rel[i]
+ if(j==4)return ['Bij de ingang vroeg '+other+' me of ik de uitnodiging nog had.','Ik hield de deur open voor '+other+'.','De portier moest de naam van '+other+' twee keer opzoeken.','Toen ik binnenkwam, belde '+other+' nog buiten.','Ik herkende de stem van '+other+' al in de gang.','Ik kwam vlak na '+other+' aan en moest wachten bij de balie.'][a%6]
+ if(j==2)return (tone==2?'U wilt weten wat ik voor mezelf hield? ':['Dat brengt me op iets wat ik eerder had moeten vertellen. ','Ik had een reden om dat niet meteen te vertellen. ','Ik schaam me er een beetje voor. '][a%3])+s.secret[i]
+ return (s.seed+i)%2?conf[s.m[i]]:alternate[s.m[i]]
+}
+function newStatement(i,n,f){
+ let p=name(s.pair[i]),v=s.variant[i],t=s.seed%3
+ if(n==3||n==4){
+ let type=['zool','afdruk','sleutel'][typeOf(n)],absent=s.missing[n-3].includes(i)
+ if(absent)return f?'Vraag het laboratorium waarom mijn kaart leeg is. Als er geen materiaal is, kunt u mij ook niet uitsluiten.':['Mijn '+type+' is niet geregistreerd. Waar wilt u die dan mee vergelijken?','Ik zie mijn naam wel, maar ik mis de foto ernaast.','De portier heeft geen bruikbare vergelijking van mij ingeleverd.'][v%3]
+ if(f)return ['Kunt u de twee afbeeldingen naast elkaar leggen? Ik wil zelf zien wat u bedoelt.','Als u het zeker wilt weten, vergelijk dan ook het materiaal van '+p+'.','Het gaat om de vorm. Aan die kleur zou ik weinig waarde hechten.','Het lijkt me verstandig ook te kijken wie er toen ergens anders was.'][v%4]
+ return [['Op mijn schoenen zat ook kalk. Ik ben eerder langs de verbouwing gelopen.','Mijn zolen zijn nog bijna nieuw. Het profiel moet goed zichtbaar zijn.','Ik droeg de hele bijeenkomst hetzelfde paar.'],['Ik heb de afdruk zelf bij de portier afgegeven.','Hoeveel mensen hebben zo’n patroon? Een paar lijnen lijken me weinig.','Van dat doosje weet ik niets. Ik wil eerst mijn eigen afdruk zien.'],['Mijn sleutel zat aan een ring met mijn huissleutels.','Er lagen meerdere exemplaren klaar bij de ingang.','De beheerder schreef mijn naam op toen ik de sleutel aannam.']][typeOf(n)][v%3]}
+ if(n==0)return f?['De eerste oproep begon om '+nowAt(-s.delay)+'. De tweede kwam pas na de aanval.','Volgens de meldkamer moet u terugrekenen vanaf de tweede oproep.','De aanval viel precies tussen beide gesprekken in.'][s.lead]:['De portier heeft beide gesprekken bewaard. Hebt u de terugbelnotitie gelezen?','Volgens mij stond de telefoon wel goed. Bij de camera’s weet ik dat niet.','Ik hoorde dat het alarm automatisch doorging naar de portier.'][v%3]
+ if(n==6)return f?'De telefoon en de recorder hebben elk een eigen klok. Hebt u de tijdcontrole al gezien?':['Die twee gezichten horen bij één opname. Kijk vooral naar de tijd erboven.','De portier liet me drie opnamen zien. Op elke foto stonden twee mensen.','Die kleine foto’s onderaan komen uit de gezichtsherkenning bij de deur.'][v%3]
+ if(n==1&&s.moved)return f?testimony(i,0):['Ik weet niet waar het gebeurd is. Kijkt u eens goed naar die vezels en vlekken.','Dus daar is het niet gebeurd? Dan heeft iemand moeten slepen.','Als ik u was, zou ik elke ruimte nog eens in gedachten langslopen.'][v%3]
+ if(n==1)return f?testimony(i,0):['Ik ken '+where(s.r)+' van een eerdere rondleiding.','Ik ben hier vaker geweest. De deur van '+where(s.r)+' blijft soms hangen.','Ik wist niet dat het in '+where(s.r)+' was gebeurd.'][v%3]
+ if(n==7)return asked(i,3)?conf[s.m[i]]:f?'Ik wil de brief samen met u openen zodra we het rapport hebben besproken.':['Ik herken het handschrift op de envelop.','Ik verwachtte post, maar pas morgen.','Ik heb die brief zelf nog niet gelezen.'][v%3]
+ return recalled(i,n,f)|| (n==5?(f?'Kijk bij de verzekerde voorwerpen. De rekening vertelt u niets over eten of drinken.':'Die afschrijvingen gaan over het onderhoud van de collectie.'):f?'Het rapport vermeldt dit letterlijk. “'+marks[s.w]+'”':'Ik dacht dat de doodsoorzaak nog niet vaststond.')}
+function askAbout(i,j){
+ let k=s.pair[i],a=rooms[s.places[j]],v=s.variant[i]
+ let reply=k==j?testimony(i,1):['Ik weet dat '+name(j)+' en '+name(s.pair[j])+' elkaar al langer kennen.','Ik zou '+name(s.pair[j])+' ernaar vragen. Die twee kennen elkaar.','Bij de ontvangst zag ik '+name(j)+' even praten met '+name(s.pair[j])+'.'][v%3]
+ let w=witness(i);w.links??=[];if(w.links.includes(j))return;w.links.push(j)
+ logReply(i,'Wat weet u over '+name(j)+'?',reply,0,0,{challenge:true})}
+function social(i){let w=witness(i);return '<details><summary>Vraag naar een andere gast</summary>'+ids(6).filter(n=>n!=i).map(n=>w.links?.includes(n)?box(name(n)+' · Zie verslag'):btn(name(n),'askAbout('+i+','+n+')')).join('')+'</details>'}
+function crypt(n){
+ let a=spots[x].split('|'),slot=s.slot[x],order=s.codes[x],pos=order.indexOf(slot),next=order[(pos+1)%3],last=order[(pos+2)%3],r=riddles[x],index=(s.seed+x)%3
+ let clue=[r[slot],'De plek die je zoekt komt direct vóór deze in de inspectieronde. “'+r[next]+'”','De inspecteur sloeg één plek over na deze aanwijzing. “'+r[next]+'” Zoek waar hij daarna uitkwam.'][s.level]
+ if(s.level){
+ let before=order[(pos+2)%3],forward=order[(pos+1)%3]
+ let rules=['Begin bij de oplossing van dit raadsel en ga één plaats verder. “'+r[before]+'”','Schrap de twee plekken die hier beschreven worden. “'+r[before]+'” en “'+r[forward]+'”','Zoek de plek net vóór de oplossing. “'+r[forward]+'”','Loop terug vanaf de oplossing. Sla de eerste plek over en kies de tweede. “'+r[before]+'”','De portier liep achteruit. Hij noteerde eerst “'+r[forward]+'” en twee stappen later “'+r[before]+'”. Wat zag hij ertussen?']
+ clue=rules[(s.seed+x*7+slot+(s.attempts[x]||0))%(s.level==1?3:5)]
+ }
+ let options=order.map(j=>btn(a[j],'attempt('+j+')')).join('')
+ return hero(x+1,'Westerhage',rooms[x])+go('‹ Alle ruimtes','rooms')+(found(n)?box(tag('Spoor veiliggesteld')+a[slot])+evidence(n)+go('Volgende ruimte','rooms'):tag('Notitie van de portier')+'<p>'+clue+'</p>'+(s.level?box('Volg de volgorde hieronder. Na de laatste plek begint de ronde opnieuw.'):'')+(s.attempts[x]?box('Geen spoor. De portier begint zijn ronde nu ergens anders. Bekijk de volgorde opnieuw.'):'')+options+'<details ontoggle="if(this.open){s.hint=true;save()}"><summary>Extra aanwijzing</summary>'+details[x][slot]+'</details>')}
+function attempt(j){if(j==s.slot[x])return examine(j);s.tries.push(3*x+j);s.attempts[x]=(s.attempts[x]||0)+1;s.codes[x]=[s.codes[x][1],s.codes[x][2],s.codes[x][0]];show('room',x,true)}
+function hub(){
+ let r=db.regular,d=db.days[today()],a=stats()
+ app.innerHTML='<main style="padding:0"><div class="intro">'+tag('Westerhage  /  Versie 1.9')+'<h1>ALIBI</h1><p>Iedereen heeft iets te verbergen.</p>'+(r&&!r.end?btn('Hervat dossier '+r.id,"openCase('regular')",'gold'):'')+btn('Nieuwe zaak','start()',r&&!r.end?'':'gold')+btn(tag(pretty(today()))+(d?(d.end?'Bekijk dagresultaat':'Verder met de dagzaak'):'Speel de dagzaak'),"openCase(today())",'daybtn')+'<div class="row">'+go('Mijn carrière','career',0,'daybtn')+go('Archief','history',0,'daybtn')+'</div>'+(r?.end?btn('Bekijk ontknoping',"openCase('regular')",'daybtn'):'')+tag(ranks[a.rank]+' · '+a.xp+' XP')+'</div></main>'}
+function desk(){
+ return hero(0,modes[s.level]+' · Melding '+nowAt(s.arrival),story()[0])+'<div class="row">'+face(s.v)+'<div>'+tag('Slachtoffer')+'<h3>'+names[s.v]+'</h3></div></div><p>'+meeting()+'</p>'+news()+go('Onderzoek het landgoed','rooms',0,'gold')+go('Ondervraag de gasten','people')+go('Bewijskamer · '+s.lab.length+' van 8 onderzocht','lab')+go('Open recherchebord','board')+go('Beschuldiging indienen','accuse')}
+function chooseLevel(){app.innerHTML='<header>ALIBI'+go('Menu','home')+'</header><main>'+head('Nieuwe zaak','Kies je niveau')+['Rechtstreekse raadsels, volledige sporen en een camera die gelijkloopt.','Cryptische aanwijzingen, ontbrekende afdrukken, een afwijkende cameraklok en een plaats delict die je zelf moet afleiden.','Meer ontbrekend materiaal, een extra denkstap per ruimte en een laat bevestigd alibi.'].map((v,i)=>btn(tag(modes[i])+'<div>'+v+'</div>','start('+i+')')).join('')+'<p>Iedere zaak heeft zes gasten. Dagzaken spelen op niveau Rechercheur.</p></main>'}
+
+const alternate=['Ik zou het huis erven. Na het bezoek aan de notaris morgen krijg ik helemaal niets meer.','Elke maand betaalde ik voor stilte. Nu moest ik ineens dubbel betalen.','Mijn broer zit onschuldig vast door die leugen. Ik wilde dat iemand daarvoor zou boeten.','Ik heb geld van de stichting gebruikt voor mezelf. Morgen zou de politie de cijfers krijgen.','Ik zag de berichten op de telefoon van mijn partner. Ze wilden samen verder, zonder mij.','Als de rechter dat rapport leest, verlies ik misschien het gezag over mijn kind.','Het is mijn boek. Ze wilden het uitgeven onder de naam van een ander.','Na een overlijden zou die polis mij genoeg opleveren om alle schulden af te betalen.','Ik zou mijn baan verliezen. Na al die jaren kreeg ik één dag om mijn spullen te pakken.','We moesten ons huis uit. Ik had nog een week om iets te vinden.','Als mijn tegenkandidaat wegviel, stond niets mijn verkiezing tot partijleider meer in de weg.','Ik heb de akte zelf ondertekend met een andere naam. Morgen zou dat uitkomen.','Ik heb jaren verzwegen wie mijn vader is. Morgen zou de hele familie het weten.','Zonder die ene tegenstem kon de verkoop van mijn bedrijf doorgaan.','Het museum zoekt een doek dat bij mij boven hangt. Ik had tot middernacht om het terug te brengen.','Mijn vriend zou de schuld krijgen voor iets wat hij niet gedaan heeft. Ik moest ingrijpen.','Zonder een geslaagd beroep zou ik nooit meer een wedstrijd mogen spelen.','Ik kreeg mijn ring terug waar iedereen bij was. We zouden over drie dagen trouwen.','Het dorpshuis moest verdwijnen voor een hotel. Morgen zou het besluit definitief worden.','Ik had mijn meetresultaten aangepast. Zodra de redactie de echte gegevens zag, was mijn loopbaan voorbij.']
+
 function make(){
 let [v,...p]=cast(),[k,a,b,c,d,e]=mix(ids(6)),r=pick(12),t=pick(5),w=pick(18),m=mix(ids(20)),away=mix(ids(12).filter(i=>i!=r)),falsehood=mix([k,a,b]),fiber=mix([k,c,d]),locations=away.slice(0,7);locations.splice(1,0,r)
 let ar=mix(ids(3)),attr=ids(6).map(i=>fiber.includes(i)?ar[0]:ar[1+pick(2)])
@@ -114,36 +259,42 @@ function save(){
 function today(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Amsterdam'}).format(new Date())}
 function pretty(d){return new Date(d+'T12:00Z').toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Amsterdam'})}
 function deterministic(day){
- let seed=Number(day.replaceAll('-',''))
- randomSource=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
- try{return {...make(),day}}finally{randomSource=Math.random}}
+ let seed=2166136261
+ for(let c of day)seed=Math.imul(seed^c.charCodeAt(0),16777619)
+ randomSource=()=>{seed=seed+0x6D2B79F5|0;let n=Math.imul(seed^seed>>>15,1|seed);n=n+Math.imul(n^n>>>7,61|n)^n;return ((n^n>>>14)>>>0)/4294967296}
+ try{return {...fresh(),day}}finally{randomSource=Math.random}}
 function openCase(key){
  save();slot=key;s=key=='regular'?db.regular:db.days[key]||deterministic(key)
+ if(!s.v18&&s.verhoor)for(let [id,w] of Object.entries(s.verhoor)){for(let v of w.log){let j=questions.indexOf(v.q);if(/garderobe/i.test(v.q)&&!v.e)j=1;if(j>=0){v.q=question(j);v.a=talk(+id,j)}else if(/garderobe/i.test(v.a)){v.a='Ik herkende de spullen van een van de andere gasten.'}}}
  show(s.end?'end':'case')}
-function start(){if(!db.regular||db.regular.end||confirm('Je lopende gewone zaak vervangen? Je dagzaken blijven bewaard.')){slot='regular';s=make();show('case')}}
+function varied(level){
+ let recent=db.history.slice(-4),z
+ for(let n=0;n<60;n++){z=fresh(level);if(!recent.some(h=>h.story===z.story||h.solution[1]==weapons[z.w]||h.solution[2]==motives[z.m[z.k]]||h.solution[3]==rooms[z.r]))break}
+ return z}
+function start(level){if(level===undefined)return chooseLevel();if(!db.regular||db.regular.end||confirm('Je lopende gewone zaak vervangen? Je dagzaken blijven bewaard.')){slot='regular';s=varied(level);show('case')}}
 const ranks=['Aspirant','Agent','Rechercheur','Hoofdrechercheur','Inspecteur','Hoofdinspecteur','Meesterdetective'],limits=[0,500,1500,3500,7500,15000,30000]
 function stats(){
- let xp=0,wins=0,streak=0,best=0,daily=0,proofs=0,seen=new Set()
- for(let a of db.history){xp+=a.xp;if(a.score==5){wins++;streak++;seen.add(a.route);if(a.day)daily++;if(a.proof)proofs++}else streak=0;best=Math.max(best,streak)}
+ let xp=0,wins=0,streak=0,best=0,daily=0,proofs=0,seen=new Set(),routesSeen=new Set()
+ for(let a of db.history){xp+=a.xp;if(a.score==5){wins++;streak++;a.story===undefined?routesSeen.add(a.route):seen.add(a.story);if(a.day)daily++;if(a.proof)proofs++}else streak=0;best=Math.max(best,streak)}
  let rank=limits.filter(n=>xp>=n).length-1
- return {xp,wins,streak,best,daily,proofs,rank,types:seen.size,total:db.history.length}}
+ return {xp,wins,streak,best,daily,proofs,rank,types:Math.min(12,Math.max(seen.size,routesSeen.size)),total:db.history.length}}
 const awards=[
 ['Eerste doorbraak','Los een zaak volledig op.',a=>a.wins],
-['Sluitend bewijs','Los een zaak op met beide doorslaggevende stukken.',a=>a.proofs],
+['Sluitend bewijs','Los een zaak op met alle doorslaggevende stukken.',a=>a.proofs],
 ['Scherpe blik','Vind alle acht sporen zonder een verkeerde zoekkeuze.',()=>db.history.some(h=>h.precise)],
 ['Eigen inzicht','Los een zaak op zonder de hint te openen.',()=>db.history.some(h=>h.score==5&&!h.hint)],
 ['Dossier van de dag','Los een dagelijkse zaak op.',a=>a.daily],
 ['Drie op rij','Los drie zaken achter elkaar op.',a=>a.best>=3],
 ['Verhoorspecialist','Stel alle 36 vragen in één afgesloten onderzoek.',()=>db.history.some(h=>h.questions>=36)],
 ['Vaste dienst','Los vijf dagelijkse zaken op.',a=>a.daily>=5],
-['Alle invalshoeken','Los alle tien soorten zaken op.',a=>a.types>=10],
+['Alle invalshoeken','Los tien verschillende verhalen op.',a=>a.types>=10],
 ['Veteraan','Los 25 zaken op.',a=>a.wins>=25]]
 function earned(a){return awards.map((v,i)=>v[2](a)?i:-1).filter(i=>i>=0)}
 function record(){
  if(s.end)return
- let before=stats(),old=earned(before),correct=[s.k,s.w,s.m[s.k],s.r,s.t].map((v,i)=>v==s.ans[i]),score=correct.filter(Boolean).length,proof=[3,4].every(i=>s.proof.includes(i)),precise=s.seen.length==8&&s.tries.length==8
+ let before=stats(),old=earned(before),correct=[s.k,s.w,s.m[s.k],s.r,s.t].map((v,i)=>v==s.ans[i]),score=correct.filter(Boolean).length,proof=(s.v18?[3,4,6]:[3,4]).every(i=>s.proof.includes(i)),precise=s.seen.length==8&&s.tries.length==8
  let points=[score*20,score==5?100:0,proof?40:0,precise?30:0,score==5&&s.day?50:0]
- let item={serial:++db.serial,id:s.id,day:s.day,closed:today(),score,correct,proof,precise,hint:!!s.hint,questions:s.asked.length,route:s.route,v:s.v,k:s.p[s.k],answers:options().map((a,i)=>a[s.ans[i]]),solution:[name(s.k),weapons[s.w],motives[s.m[s.k]],room(),time()],points,xp:points.reduce((a,b)=>a+b,0)}
+ let item={story:s.story,serial:++db.serial,id:s.id,day:s.day,closed:today(),score,correct,proof,precise,hint:!!s.hint,questions:s.asked.length,route:s.route,v:s.v,k:s.p[s.k],answers:options().map((a,i)=>a[s.ans[i]]),solution:[name(s.k),weapons[s.w],motives[s.m[s.k]],room(),time()],points,xp:points.reduce((a,b)=>a+b,0)}
  db.history.push(item)
  let after=stats()
  item.newAwards=earned(after).filter(i=>!old.includes(i));item.promotion=after.rank>before.rank?ranks[after.rank]:''
@@ -159,18 +310,15 @@ function badge(a){
 function editAlias(){let v=prompt('Naam van je rechercheur',db.alias);if(v?.trim()){db.alias=v.trim().slice(0,32);show('career')}}
 function career(){
  let a=stats(),got=earned(a)
- return head('Personeelsdossier','Mijn carrière')+badge(a)+btn('Naam wijzigen','editAlias()')+go('Dossierarchief · '+a.total,'history',0,'gold')+grid([[a.wins+' / '+a.total,'Opgelost'],[a.total?Math.round(a.wins/a.total*100)+'%':'Nog geen score','Succes'],[a.streak,'Huidige reeks'],[a.best,'Beste reeks'],[a.daily,'Dagzaken opgelost'],[a.types+' / 10','Soorten opgelost']].map(([n,k])=>'<div class="metric"><h3>'+n+'</h3>'+tag(k)+'</div>'))+
+ return head('Personeelsdossier','Mijn carrière')+badge(a)+btn('Naam wijzigen','editAlias()')+go('Dossierarchief · '+a.total,'history',0,'gold')+grid([[a.wins+' / '+a.total,'Opgelost'],[a.total?Math.round(a.wins/a.total*100)+'%':'Nog geen score','Succes'],[a.streak,'Huidige reeks'],[a.best,'Beste reeks'],[a.daily,'Dagzaken opgelost'],[a.types+' / 12','Verhalen opgelost']].map(([n,k])=>'<div class="metric"><h3>'+n+'</h3>'+tag(k)+'</div>'))+
  '<details><summary>Rangen en XP</summary><p>Elk juist antwoord levert 20 XP op. Met vijf juiste antwoorden verdien je 100 XP extra. Een volledig opgeloste dagzaak geeft nog eens 50 XP. De juiste combinatie bewijsstukken levert 40 XP op en acht foutloze zoekkeuzes 30 XP.</p>'+ranks.map((r,i)=>'<div class="points">'+r+'<span>'+limits[i]+' XP</span></div>').join('')+'</details><h2>Onderscheidingen · '+got.length+'/10</h2>'+awards.map(([n,d],i)=>'<div class="row award '+(got.includes(i)?'won':'')+'">'+medal(i)+'<div>'+tag(got.includes(i)?'Behaald':'Nog te verdienen')+'<h3>'+n+'</h3>'+d+'</div></div>').join('')+'<p>Je carrière wordt vanaf versie 1.3 op dit apparaat in deze browser bijgehouden. Een zaak telt mee zodra je de beschuldiging indient.</p>'}
 function historyPage(){
  let pending=Object.keys(db.days).filter(k=>!db.days[k].end).sort().reverse()
- return head('Recherche Westerhage','Dossierarchief')+go('Mijn carrière','career')+(pending.length?'<h2>Open dagzaken</h2>'+pending.map(k=>btn(pretty(k),"openCase('"+k+"')")).join(''):'')+'<h2>Afgesloten zaken</h2>'+([...db.history].reverse().map(h=>go(tag(h.day?'Dagzaak · '+pretty(h.day):pretty(h.closed)+' · '+h.id)+'<h3>'+routes[h.route][0]+'</h3>'+h.score+' van 5 juist · +'+h.xp+' XP','report',h.serial)).join('')||'<p>Hier vind je straks je resultaten en de oplossingen.</p>')}
+ return head('Recherche Westerhage','Dossierarchief')+go('Mijn carrière','career')+(pending.length?'<h2>Open dagzaken</h2>'+pending.map(k=>btn(pretty(k),"openCase('"+k+"')")).join(''):'')+'<h2>Afgesloten zaken</h2>'+([...db.history].reverse().map(h=>go(tag(h.day?'Dagzaak · '+pretty(h.day):pretty(h.closed)+' · '+h.id)+'<h3>'+(h.story===undefined?routes[h.route][0]:stories[h.story][0])+'</h3>'+h.score+' van 5 juist · +'+h.xp+' XP','report',h.serial)).join('')||'<p>Hier vind je straks je resultaten en de oplossingen.</p>')}
 function report(){
  let h=db.history.find(a=>a.serial==x)
- return go('‹ Dossierarchief','history')+head('Dossier '+h.id+' · '+pretty(h.closed),routes[h.route][0])+box(tag('Slachtoffer')+names[h.v])+fields.map((f,i)=>box(tag(f)+(h.correct[i]?'✓ ':'')+h.solution[i]+(h.correct[i]?'':'<p>Jij koos '+h.answers[i]+'</p>'))).join('')+reward(h)}
-function home(){
- let a=stats(),d=today(),day=db.days[d],r=db.regular
- app.innerHTML='<main style="padding:0"><div class="intro">'+tag('Westerhage  /  Versie 1.5')+'<h1>ALIBI</h1><p>Iedereen heeft iets te verbergen.</p>'+(r?btn(r.end?'Bekijk ontknoping':'Hervat dossier '+r.id,"openCase(\'regular\')",'gold'):'')+btn('Nieuwe zaak','start()',r?'':'gold')+btn(tag('Dagzaak · '+pretty(d))+(day?(day.end?'Bekijk dagresultaat':'Verder met de dagzaak'):'Speel de dagzaak'),"openCase(today())",'daybtn')+go(tag(ranks[a.rank]+' · '+a.xp+' XP')+'Mijn carrière','career',0,'daybtn')+'</div></main>'}
-const btn=(a,b,c='')=>`<button class="${c}" onclick="${b.replaceAll(String.fromCharCode(34),'&quot;')}">${a}</button>`,go=(a,b,i=0,c='')=>btn(a,`show('${b}',${i})`,c),tag=a=>'<small>'+a+'</small>',box=a=>'<div class="box">'+a+'</div>',img=(a,c='')=>'<img class="'+c+'" src="'+a+'.jpg" alt="">',hero=(i,a,b)=>'<div class="hero">'+img('r'+i)+'<div>'+tag(a)+'<h1>'+b+'</h1></div></div>',name=i=>names[s.p[i]],list=a=>a.map(name).join(', '),has=i=>s.lab.includes(i),found=i=>s.seen.includes(3*s.locations[i]+s.slot[s.locations[i]]),asked=(i,j)=>s.asked.includes(i*10+j),face=i=>img('p'+i,'face'),time=()=>times[s.t],room=()=>rooms[s.r]
+ return go('‹ Dossierarchief','history')+head('Dossier '+h.id+' · '+pretty(h.closed),(h.story===undefined?routes[h.route][0]:stories[h.story][0]))+box(tag('Slachtoffer')+names[h.v])+fields.map((f,i)=>box(tag(f)+(h.correct[i]?'✓ ':'')+h.solution[i]+(h.correct[i]?'':'<p>Jij koos '+h.answers[i]+'</p>'))).join('')+reward(h)}
+const btn=(a,b,c='')=>`<button class="${c}" onclick="${b.replaceAll(String.fromCharCode(34),'&quot;')}">${a}</button>`,go=(a,b,i=0,c='')=>btn(a,`show('${b}',${i})`,c),tag=a=>'<small>'+a+'</small>',box=a=>'<div class="box">'+a+'</div>',img=(a,c='')=>'<img class="'+c+'" src="'+a+'.jpg" alt="">',hero=(i,a,b)=>'<div class="hero">'+img('r'+i)+'<div>'+tag(a)+'<h1>'+b+'</h1></div></div>',name=i=>names[s.p[i]],list=a=>a.map(name).join(', '),has=i=>s.lab.includes(i),found=i=>s.seen.includes(3*s.locations[i]+s.slot[s.locations[i]]),asked=(i,j)=>s.asked.includes(i*10+j),face=i=>img('p'+i,'face'),time=()=>(s.clock||times)[s.t],room=()=>rooms[s.r]
 const kinds=['Schoenafdruk','Vingerafdruk','Sleutelregister']
 const introTrace=[
 'De dader liep na de aanval door gemorste kalk. Vergelijk de zool met de proefafdrukken van de gasten. Let op de groeven.',
@@ -178,12 +326,12 @@ const introTrace=[
 'De dader sloot na de aanval de archiefkast af. De beheerder toont de reservesleutel van de kast. Vergelijk de vorm met de exemplaren die de gasten persoonlijk ontvingen. Niemand wisselde van sleutel.']
 const typeOf=i=>(s.seed+(i==3?0:1+(s.id%2)))%3
 function sample(i,j){
- let t=typeOf(i),base=(s.id+s.seed*2+i)%3,group=i==3?s.fiber:s.falsehood
+ let t=typeOf(i),base=(s.id+s.seed*2+i)%3,group=s.v18?s.groups[i-3]:i==3?s.fiber:s.falsehood
  return 3*t+(base+(group.includes(j)?0:1+((s.locked[j]+i)%2)))%3}
 const stamp=(delta)=>{let v=Number(time().split('.')[0])*60+Number(time().split('.')[1])+delta;return Math.floor(v/60)+':'+String(v%60).padStart(2,'0')}
 function traceText(i){
  let t=typeOf(i)
- if(s.end)return kinds[t]+': '+list(i==3?s.fiber:s.falsehood)+' komen in aanmerking.'
+ if(s.end)return kinds[t]+': '+list(s.v18?s.groups[i-3]:i==3?s.fiber:s.falsehood)+' komen in aanmerking.'
  return introTrace[t]}
 function toggleMatch(i,j){
  let a=s.matches[i];if(a.includes(j))a.splice(a.indexOf(j),1);else a.push(j)
@@ -194,9 +342,9 @@ function inspectPic(code){
 const photo=code=>btn(img(code),'inspectPic("'+code+'")','photobtn')
 function matching(i){
  let j=s.view[i],selected=s.matches[i],both=ids(6).filter(n=>s.matches[3].includes(n)&&s.matches[4].includes(n)),other=7-i
- return go('‹ Bewijskamer','lab')+head('Sporenonderzoek  /  '+i,kinds[typeOf(i)])+'<p>'+traceText(i)+'</p><div class="duo"><div>'+tag('Referentie')+photo('f'+sample(i,s.k))+'</div><div>'+tag('Gast '+(j+1)+' van 6')+photo('f'+sample(i,j))+'</div></div><div class="caption">Tik op een foto voor details</div><div class="switch">'+btn('‹','changeGuest('+i+','+(j+5)%6+')')+face(s.p[j])+'<span>'+name(j)+'</span>'+btn('›','changeGuest('+i+','+(j+1)%6+')')+'</div>'+btn(selected.includes(j)?'Overeenkomst verwijderen':'Markeer als overeenkomst','toggleMatch('+i+','+j+')',selected.includes(j)?'':'gold')+'<div class="shortlist">'+ids(6).map(n=>btn((selected.includes(n)?'✓ ':'')+name(n),'changeGuest('+i+','+n+')',n==j?'chosen':'')).join('')+'</div>'+box(tag('Mijn selectie bij beide sporen')+(both.length?list(both):'Nog geen gezamenlijke selectie.')+'<p>Je markeringen zijn eigen vermoedens. Je kunt ze altijd wijzigen.</p>')+(has(other)?go('Vergelijk ook '+title(other).toLowerCase(),'compare',other):box('Zoek ook het tweede spoor en laat het onderzoeken.'))+go('Open recherchebord','board')}
+ return go('‹ Bewijskamer','lab')+head('Sporenonderzoek  /  '+i,kinds[typeOf(i)])+'<p>'+traceText(i)+'</p><div class="duo"><div>'+tag('Referentie')+photo('f'+sample(i,s.k))+'</div><div>'+tag('Gast '+(j+1)+' van 6')+(s.v18&&s.missing[i-3].includes(j)?box('Geen bruikbaar materiaal. Deze gast blijft mogelijk.'):photo('f'+sample(i,j)))+'</div></div><div class="caption">Tik op een foto voor details</div><div class="switch">'+btn('‹','changeGuest('+i+','+(j+5)%6+')')+face(s.p[j])+'<span>'+name(j)+'</span>'+btn('›','changeGuest('+i+','+(j+1)%6+')')+'</div>'+btn(selected.includes(j)?'Markering verwijderen':'Nog mogelijk','toggleMatch('+i+','+j+')',selected.includes(j)?'':'gold')+'<div class="shortlist">'+ids(6).map(n=>btn((selected.includes(n)?'✓ ':'')+name(n),'changeGuest('+i+','+n+')',n==j?'chosen':'')).join('')+'</div>'+box(tag('Mijn selectie bij beide sporen')+(both.length?list(both):'Nog geen gezamenlijke selectie.')+'<p>Je markeringen zijn eigen vermoedens. Je kunt ze altijd wijzigen.</p>')+(has(other)?go('Vergelijk ook '+title(other).toLowerCase(),'compare',other):box('Zoek ook het tweede spoor en laat het onderzoeken.'))+go('Open recherchebord','board')}
 function callLog(){
-return '<div class="phone">'+tag('Telefoon van '+names[s.v])+'<h3>Recente oproepen</h3>'+[[ -18,'Beheerder','00:21'],[-9,'Onbekend','Gemist'],[-4,'Receptie','00:16']].map(([n,a,b])=>'<div class="points"><span>'+a+' · '+b+'</span><span>'+stamp(n)+'</span></div>').join('')+'<details><summary>Lees gesprek met receptie</summary><p>“Heeft u mijn zes enveloppen ontvangen?”</p><p>“Ja. Ze liggen in het privéarchief. Zal ik ze vanavond uitdelen?”</p><p>“Nee, wacht tot morgenochtend. Ook als iemand erom vraagt.”</p></details></div>'}
+return '<div class="phone">'+tag('Telefoon van '+names[s.v])+'<h3>Recente oproepen</h3>'+[[ -18,'Beheerder','00:21'],[-9,'Onbekend','Gemist'],[-4,'Receptie','00:16']].map(([n,a,b])=>'<div class="points"><span>'+a+' · '+b+'</span><span>'+stamp(n)+'</span></div>').join('')+'<details><summary>Lees gesprek met receptie</summary><p>“Heeft u mijn zes enveloppen ontvangen?”</p><p>“Ja. Ze liggen in het privéarchief. Zal ik ze vandaag uitdelen?”</p><p>“Nee, wacht tot morgenochtend. Ook als iemand erom vraagt.”</p></details></div>'}
 function ledger(){
  let sum=0
  return '<div class="paper">'+tag('Rekeningoverzicht  /  Westerhage')+'<h3>Inkoop en onderhoud</h3>'+[0,1,2].map((n)=>{let price=35+(s.seed+37*n)%146;sum+=price;return '<div class="points"><span>'+['Restauratie','Transport','Verzekering'][n]+'</span><span>€ '+price+',00</span></div>'}).join('')+'<hr>Afgeschreven · € '+sum+',00</div><details><summary>Bekijk verzekerde voorwerpen</summary>'+ids(16).map(n=>'<p>'+weapons[n]+'</p>').join('')+'</details>'}
@@ -204,17 +352,17 @@ function archiveLetters(){
  return '<p>Bespreek de enveloppen in de verhoorkamer. Geopende brieven blijven hier leesbaar.</p>'+ids(6).map(j=>{let opened=asked(j,3)||asked(j,6);return opened?'<details><summary>'+name(j)+'</summary><div class="paper letter">Beste '+name(j).split(' ')[0]+',<br><br>'+ (asked(j,3)?letters[s.m[j]]:'Ik weet wat je verborgen houdt. Je vertelde me zelf het volgende.<br><br>“'+s.secret[j]+'”<br><br>Ik houd dit voorlopig tussen ons.')+'<br><br>'+names[s.v]+'</div></details>':go(name(j)+' · Gesloten','person',j)}).join('')}
 const letters=['Morgenochtend ga ik naar de notaris. Je naam verdwijnt uit mijn testament.','Het dubbele bedrag, morgen voor negen uur. Anders vertel ik alles.','Ik zal mijn verklaring tegen je broer niet intrekken.','De politie ontvangt morgen de boekhouding van de stichting.','Je partner heeft voor mij gekozen. Morgen vertellen we het de familie.','De rechter krijgt morgen mijn rapport over de zorg voor je kind.','Op de omslag van het boek zal alleen mijn naam staan.','Ik heb ontdekt wie er op mijn levenspolis staat. Morgen laat ik dat wijzigen.','Je laatste werkdag is morgen. Lever je toegangspas in.','De woning moet volgende week leeg zijn.','Ik blijf kandidaat. Laat de stemming maar beslissen.','Een expert controleert morgen de handtekening op de koopakte.','Morgen vertel ik de familie wie je vader is.','Ik stem tegen de verkoop van je bedrijf.','Breng het doek voor middernacht terug naar het museum.','Je vriend moet zich morgen verantwoorden.','Ik wijs je beroep af. Je mag nooit meer aan een wedstrijd meedoen.','Het huwelijk gaat niet door. De ring is weer van jou.','Morgen teken ik voor de sloop van het dorpshuis.','De redactie krijgt morgen de oorspronkelijke meetgegevens.']
 function attachments(i){
- if(!s.forensic)return ''
+ if(s.v18&&i==0)return phone()+news();if(s.v18&&i==6)return cam()+news();if(!s.forensic)return ''
  if(i==3||i==4)return '<div class="tracepic">'+photo('f'+sample(i,s.k))+'</div>'+go('Vergelijk met zes gasten','compare',i,'gold')+(s.matches[i].length?box(tag('Mijn selectie')+list(s.matches[i])):'')
  if(i==0)return photo('f10')+callLog()
  if(i==5)return photo('f11')+ledger()
  if(i==6)return '<div class="monitor">'+photo('f12')+'<span>CAM 02 · '+stamp(-1)+'</span></div>'+box(tag('Archiefbeeld  /  Trappenhal')+'De gang was één minuut voor de aanval leeg. De camera bestrijkt alleen deze gang.')
  if(i==7)return photo('f9')+archiveLetters()
- if(i==1)return photo('r'+(s.r+1))
+ if(i==1)return s.moved?'':photo('r'+(s.r+1))
  return ''}
 
-const rt=()=>routes[s.route],attr=i=>rt()[5+s.attr[i]],title=i=>s.forensic&&[3,4].includes(i)?kinds[typeOf(i)]:s.forensic&&i==0?'Horloge en telefoon':s.forensic&&i==5?'Financieel dossier':s.forensic&&i==6?'Camerabeeld':i==3?rt()[3]:i==4?rt()[1]:['Medisch horloge','Scèneonderzoek','Sectieverslag','','','Inventaris','Dienstrooster','Privéarchief'][i],titles=ids(8)
-function result(i){
+const rt=()=>routes[s.route],attr=i=>rt()[5+s.attr[i]],title=i=>s.moved&&i==1?'Sporen op de kleding':s.forensic&&[3,4].includes(i)?kinds[typeOf(i)]:s.forensic&&i==0?(s.v18?'Telefoonlog':'Horloge en telefoon'):s.forensic&&i==5?'Financieel dossier':s.forensic&&i==6?'Camerabeeld':i==3?rt()[3]:i==4?rt()[1]:['Medisch horloge','Scèneonderzoek','Sectieverslag','','','Inventaris','Dienstrooster','Privéarchief'][i],titles=ids(8)
+function result(i){if(s.v18)return modernResult(i);
 if(s.forensic&&[3,4].includes(i))return traceText(i)
 if(s.forensic&&i==0&&s.route%3==1)return 'Het horloge is stilgevallen. De laatste opname van de trappenhal is volgens de portier precies één minuut voor de aanval gemaakt. Bekijk het camerabeeld.'
 if(s.forensic&&i==0&&s.route%3==2)return 'Het horloge is beschadigd. De receptie bevestigt dat de aanval vier minuten na het begin van de laatste oproep plaatsvond. Bekijk het telefoonlog.'
@@ -225,7 +373,7 @@ function original(i){return [
 'De hartslag stopt abrupt om '+time()+' uur. De arts bevestigt dat de aanval toen plaatsvond.',
 'Hier vond de aanval plaats. De reconstructie bevestigt dat het lichaam nooit is verplaatst.',
 marks[s.w],
-rt()[4]+' '+attr(s.k)+'. Vergelijk met de persoonlijke spullen die op de garderobefoto’s staan.',
+rt()[4]+' '+attr(s.k)+'. Vergelijk met de persoonlijke spullen die op de registratie’s staan.',
 [1,5,9].includes(s.route)?rt()[2].split('.')[0]+'. De volgende drie gasten hadden aantoonbaar géén toegang: '+list(ids(6).filter(i=>!s.falsehood.includes(i)))+'. Alleen de andere drie konden binnenkomen.':rt()[2]+' '+list(s.falsehood)+'.',
 'De collectie omvat een briefopener met ivoren heft, een kandelaar met ronde voet, een gekarteld keukenmes met kunststof greep, een hamer met houten steel, een bronzen paard en een kurkentrekker. Ook de voorwerpen op het formulier voor de reconstructie waren aanwezig.',
 'De portier controleerde alle gasten bij aankomst en vertrek. Niemand heeft tussendoor persoonlijke spullen geruild.',
@@ -236,7 +384,7 @@ let q=3*x+j;if(s.tries.includes(q))return
 s.tries.push(q)
 if(j==s.slot[x])s.seen.push(q)
 show('room',x,true)}
-function analyze(i){s.lab.push(i);show(pg,x,true)}
+function analyze(i){if(!has(i))s.lab.push(i);show(pg,x,true)}
 function flag(){if(s.board)s.board.out=s.board.out.filter(i=>i!=x);s.flags=s.flags.includes(x)?s.flags.filter(i=>i!=x):[...s.flags,x];show(pg,x,true)}
 function evidence(i){let doc=[0,3,4,7].includes(i);return box(tag(rooms[s.locations[i]])+'<h3>'+title(i)+'</h3>'+(has(i)?'<div class="'+(doc?'paper':'')+'">'+(doc?tag(['ECG   /   POLS','', '', 'POLITIE   /   SPOOR 03','WESTERHAGE   /   LOG 04','','','PRIVÉ   /   VERZEGELD'][i])+'<hr>':'')+result(i)+'</div>'+attachments(i):btn('Laat onderzoeken', 'analyze('+i+')','gold')))}
 const alibis=pairs(`Ik was bij de|Ik zocht een plek waar ik rustig kon bellen.
@@ -248,23 +396,23 @@ Ik was vlak bij de|Ik had behoefte aan frisse lucht.
 Ik liep in de richting van de|Ik zocht het toilet.
 Ik keek even om de hoek bij de|Ik was op zoek naar mijn telefoon.`)
 function variant(i,j,n){return ((s.seed*(j+3)+i*13+j*7+s.p[i]*3)%n)}
-function talk(i,j){
+function talk(i,j){if(s.v18)return testimony(i,j);if(j==1)return 'Ik droeg '+attr(i)+'.';if(j==4)return 'Bij binnenkomst zag ik '+name((i+1)%6)+' met '+attr((i+1)%6)+'.';if(j==5)return s.rel[i];
 let lie=s.falsehood.includes(i),place=rooms[s.away[i]].toLowerCase(),a=alibis[variant(i,0,8)],o=openings[s.persona[i]][(s.seed+i+j)%4],q=(i+1)%6,t=s.tone[i*10+j]
 let part=[a[0].replace(/ de$/,place=='koetshuis'?' het':' de')+' '+place+'. '+a[1],
-['Op de foto herken ik','Ik had vanavond','Op mijn naam staat','De portier noteerde voor mij'][variant(i,1,4)]+' '+attr(i)+'. De garderobefoto klopt.',
+['Op de foto herken ik','Ik droeg','Op mijn naam staat','De portier noteerde voor mij'][variant(i,1,4)]+' '+attr(i)+'. De registratie klopt.',
 lie?['Ik heb u niet alles verteld. ','Goed, ik ben daar dus weggegaan. ','Mijn verhaal was niet volledig. ','Ik had geen zin om dit uit te leggen. '][variant(i,2,4)]+s.secret[i]:'Het onderzoeksrapport klopt. Ik was niet bij het slachtoffer toen het gebeurde.',
 conf[s.m[i]],
 ['Vraag het eens aan ','Ik herinner me vooral ','Bij de garderobe stond ','Ik stond pal achter '][variant(i,4,4)]+name(q)+'. Ik zag '+attr(q)+'.',
 s.rel[i],
 s.secret[i]][j]
 let pre=t==1?['Dank dat u de tijd neemt. ','Ik ben blij dat u luistert. ','Tussen ons dan. ','Ik vertel het u in vertrouwen. '][variant(i,j,4)]:t==2?['Laat die papieren maar liggen. ','U hoeft niet zo aan te dringen. ','Ik begrijp waar u heen wilt. ','Goed, u wilt feiten. '][variant(i,j,4)]:o+' '
-return pre+part+extra(i,j)+(t&&j==2&&(s.persona[i]%2==t-1)?' Ik herinner me de garderobefoto van '+name(q)+'. Daarop zie ik '+attr(q)+'.':'')}
-const questions=['Waar was u rond het delict?','Wat staat er op uw garderobefoto?','Leg het rapport voor','Open samen de brief','Wie zag u bij aankomst?','Hoe kende u het slachtoffer?','Wat staat er in uw brief?']
+return part}
+const questions=['Waar was u rond het delict?','Met wie hebt u een band?','Leg het rapport voor','Open samen de brief','Wie zag u bij aankomst?','Hoe kende u het slachtoffer?','Wat staat er in uw brief?']
 let pane=0,chosen=-1
-function witness(i){
+function question(n){return n==1&&!s.v18?'Wat droeg u?':questions[n]} function witness(i){
  s.verhoor??={}
  if(!s.verhoor[i]){
- let log=s.asked.filter(v=>Math.floor(v/10)==i).map(v=>({q:questions[v%10],a:talk(i,v%10),m:0}))
+ let log=s.asked.filter(v=>Math.floor(v/10)==i).map(v=>({q:question(v%10),a:talk(i,v%10),m:0}))
  s.verhoor[i]={log,pressure:0,opened:[],follow:[]}}
  return s.verhoor[i]}
 function mug(i,m=0){
@@ -287,18 +435,18 @@ function logReply(i,q,a,t,weight,extra={}){
 function ask(j,t=0){
  let i=x;if(asked(i,j))return
  witness(i);s.asked.push(i*10+j);s.tone[i*10+j]=t
- logReply(i,questions[j],talk(i,j),t,[2,3,6].includes(j)?2:0)}
+ logReply(i,question(j),talk(i,j),t,[2,3,6].includes(j)?2:0)}
 function tabTalk(n,k=-1){pane=n;chosen=k;show('person',x)}
 function viewLog(w){return [...w.log].reverse().map(v=>'<div class="record">'+tag(v.q)+'<div class="quote">'+v.a+'</div>'+tag(feelings[v.m])+'</div>').join('')||box('Nog geen verklaring.')}
 function extraLog(i){return (s.verhoor?.[i]?.log||[]).filter(v=>v.e!==undefined||v.challenge).map(v=>box(tag(v.q)+v.a)).join('')}
 function interview(i){
  let w=witness(i),last=w.log.at(-1),m=last?.m||0
- let age=[27,38,34,32,45,63,52,36,49,33,66,42,31,71,39,62][s.p[i]]||((s.p[i]>=32?48:26)+(s.p[i]*17%19))
+ let age=[27,38,34,32,45,63,52,36,49,33,66,42,31,71,39,62][s.p[i]]||[34,29,30,33,37,47,26,46,29,32,31,28,44,35,31,30,64,55,61,48,62,57,49,58,60,66,45,63,53,51,59,54][s.p[i]-16]
  return '<div class="interview"><div class="return">'+go('‹ Alle verdachten','people')+btn(s.flags.includes(i)?'Markering wissen':'Markeer als verdacht','flag()')+'</div><div class="profile">'+mug(i,m)+'<div>'+tag(s.job[i]+' · '+age+' jaar')+'<h2>'+name(i)+'</h2>'+tag(traits[s.persona[i]])+'<div class="emotion">'+feelings[m]+'</div></div></div>'+
  (last&&pane!=2&&chosen<0?tag(last.q)+(last.motion?'<div class="remark">'+name(i).split(' ')[0]+' '+last.motion+'</div>':'')+'<div class="quote">'+last.a+'</div>':'')+
  '<div class="talktabs">'+['Vragen','Bewijs tonen','Verslag '+w.log.length].map((v,n)=>btn(v,'tabTalk('+n+')',pane==n?'gold':'')).join('')+'</div>'+
- (pane==0?baseQuestions(i):pane==1?showFiles(i):viewLog(w))+
- '<details><summary>Hoe werkt een verhoor?</summary><p>Onderzoek eerst een voorwerp. Kies Bewijs tonen en bepaal hoe je de gast benadert. Vraag daarna door. Vraag bij beide fysieke sporen door om ze samen voor te leggen. Een reactie zegt iets over de spanning in het gesprek. Alleen je bewijs kan de dader aanwijzen.</p></details></div>'}
+ (pane==0?(baseQuestions(i)+(s.v18?social(i):'')):pane==1?showFiles(i):viewLog(w))+
+ '<details><summary>Hoe werkt een verhoor?</summary><p>Onderzoek eerst een voorwerp. Kies Bewijs tonen en bepaal hoe je de gast benadert. Vraag daarna door. Vergelijk de verklaringen met de beschikbare sporen. Een reactie zegt iets over de spanning in het gesprek. Alleen je bewijs kan de dader aanwijzen.</p></details></div>'}
 function baseQuestions(i){
  let suspect=s.falsehood.includes(i),text=[5,0,1,4,2,6,3].map(j=>{
  if(asked(i,j))return ''
@@ -306,34 +454,36 @@ function baseQuestions(i){
  if(j==6&&(suspect||!asked(i,2)||!has(7)))return ''
  if(j==3&&(!asked(i,2)||(!suspect&&has(7))))return ''
  if(j==3&&!has(7))return box('Onderzoek het privéarchief om door te vragen.')
- if([2,3,6].includes(j))return box(tag(j==6?questions[3]:questions[j])+btn('Rustig doorvragen','ask('+j+',1)')+btn('Zet onder druk','ask('+j+',2)'))
- return btn(questions[j],'ask('+j+')')}).join('')
+ if([2,3,6].includes(j))return box(tag(j==6?questions[3]:question(j))+btn('Rustig doorvragen','ask('+j+',1)')+btn('Zet onder druk','ask('+j+',2)'))
+ return btn(question(j),'ask('+j+')')}).join('')
  return text||box('Alle standaardvragen zijn gesteld.')+btn('Leg bewijs voor','tabTalk(1)')}
+const askText=(n,hard)=>s.moved&&n==1?(hard?'Het slachtoffer is versleept. Wat weet u daarvan?':'Zeggen deze sporen op de kleding u iets?'):(hard?hardQ:evidenceQ)[n]
 const reactions=[
  ['Ik zal vertellen wat ik weet.','Goed dat u het vraagt.','Nu u het zo zegt, herinner ik me iets.','Dank u. Ik moest even nadenken.','Ik zal u vertellen wat ik nog weet.','Mag ik het even van dichtbij zien?'],
  ['U legt me woorden in de mond.','Wacht even, u trekt wel erg snel conclusies.','Ik herken het, ja. En nu?','Houd dat eens weg van mijn gezicht!','Wilt u soms dat ik iets verzin?','U maakt me nerveus met dat dossier.']]
 const evidenceQ=['Wat herinnert u zich van het tijdstip?','Kent u deze ruimte?','Wat denkt u bij het sectieverslag?','Herkent u dit spoor?','Wat zegt dit rapport u?','Herkent u deze uitgaven?','Wat ziet u op dit beeld?','Waarom lag er een envelop voor u klaar?']
 const hardQ=['Uw tijdlijn rammelt. Wanneer was dit?','Waarom zou ik u over deze plek geloven?','Kijk naar het letsel. Wat weet u daarvan?','Ik wil nu weten of dit spoor van u is.','Wat hebt u verzwegen over dit onderzoek?','Wat hebt u met die betalingen te maken?','Kijk nog eens goed. Waar was u toen?','Wat wilt u zo graag geheimhouden?']
-function fileImage(n){
+function fileImage(n){if(s.v18&&n==6)return '';
  if(!s.forensic)return n==1?'r'+(s.r+1):''
- return ['f10','r'+(s.r+1),'','f'+sample(3,s.k),'f'+sample(4,s.k),'f11','f12','f9'][n]}
+ return ['f10',s.moved?'':'r'+(s.r+1),'','f'+sample(3,s.k),'f'+sample(4,s.k),'f11','f12','f9'][n]}
 function showFiles(i){
  let w=witness(i),n=chosen
  if(n>=0&&has(n)){
  let pic=fileImage(n),again=w.opened.includes(n)
- return btn('‹ Alle bewijsstukken','tabTalk(1)')+tag(title(n))+(pic?'<div class="tracepic">'+photo(pic)+'</div>':'')+box(result(n))+(again?box(tag('Eerdere reactie')+w.log.find(v=>v.e==n).a)+(!w.follow.includes(n)?btn('Vraag om toelichting','confront('+n+',0)','gold'):box('Dit bewijs is volledig besproken.')):btn('Rustig · '+evidenceQ[n],'confront('+n+',1)')+btn('Direct · '+hardQ[n],'confront('+n+',2)'))}
+ return btn('‹ Alle bewijsstukken','tabTalk(1)')+tag(title(n))+(s.v18&&n==6?cam():'')+(pic?'<div class="tracepic">'+photo(pic)+'</div>':'')+box(result(n))+(again?box(tag('Eerdere reactie')+w.log.find(v=>v.e==n).a)+(!w.follow.includes(n)?btn('Vraag om toelichting','confront('+n+',0)','gold'):box('Dit bewijs is volledig besproken.')):btn('Rustig · '+askText(n,0),'confront('+n+',1)')+btn('Direct · '+askText(n,1),'confront('+n+',2)'))}
  let previous=w.log.at(-1),follow=previous?.e!==undefined&&!w.follow.includes(previous.e)?btn('Vraag door over '+title(previous.e).toLowerCase(),'confront('+previous.e+',0)','gold'):''
  return follow+contradiction(i)+'<p class="casefile">Je kunt elk onderzocht bewijsstuk voorleggen en daarna om toelichting vragen.</p>'+ids(8).filter(has).map(j=>btn((fileImage(j)?img(fileImage(j)):'')+'<span>'+tag(w.follow.includes(j)?'Besproken':w.opened.includes(j)?'Doorvragen':'Voorleggen')+title(j)+'</span>›','tabTalk(1,'+j+')','row talkfile')).join('')+go('Naar de bewijskamer','lab')}
 function confront(n,t){
  let i=x,w=witness(i)
  if(!has(n)||w.follow.includes(n)||w.opened.includes(n)!=(t==0))return
- let q=t==0?'Wat bedoelt u precies?':t==1?evidenceQ[n]:hardQ[n]
+ let q=t==0?'Wat bedoelt u precies?':askText(n,t==2)
  let response=statement(i,n,t==0)
  let resistant=t==2&&([2,3,6,8,10].includes(s.persona[i])||w.pressure>=3)
- if(t){let pref=reactions[t-1][(s.seed+i+3*n+w.log.length)%6];if(resistant){w.withheld??=[];w.withheld.push(n);response=pref+' '+['Ik heb even tijd nodig.','Leg die foto eerst eens weg.','Laat me uitpraten, dan vertel ik het.','Mag ik eerst een glas water?'][(s.seed+i+n)%4]}else response=pref+' '+response;w.opened.push(n)}
+ if(s.v18&&n==6)q=t==0?'Hoe controleer ik de tijd?':'Wat herkent u op de opnamen?'
+ if(t){let pref=reactions[t-1][(s.seed+i+3*n+w.log.length)%6];if(resistant){w.withheld??=[];w.withheld.push(n);response=pref+' '+['Ik heb even tijd nodig.','Leg die foto eerst eens weg.','Laat me uitpraten, dan vertel ik het.','Mag ik eerst een glas water?'][(s.seed+i+n)%4]}else response=response;w.opened.push(n)}
  else {w.follow.push(n);if(w.withheld?.includes(n)){q='Laten we rustig opnieuw beginnen. Wat viel u op?';response=statement(i,n,false)+' '+response}}
  logReply(i,title(n)+' · '+q,response,t||1,t?([3,4,7].includes(n)?2:1):0,{e:n})}
-function statement(i,n,follow){
+function statement(i,n,follow){if(s.v18)return newStatement(i,n,follow);
  if(s.forensic){let line=recalled(i,n,follow);if(line)return line}
  let j=(i+1)%6,z=(s.seed+i+n)%4,sus=s.falsehood.includes(i),alibi=rooms[s.away[i]],place=(alibi=='Koetshuis'?'het ':'de ')+alibi.toLowerCase(),v=names[s.v].split(' ')[0]
  if(!s.forensic){
@@ -365,7 +515,7 @@ function statement(i,n,follow){
  return follow?(asked(i,3)||asked(i,6)?(sus?conf[s.m[i]]:s.secret[i]):'Vraag me eerst naar mijn alibi en leg het rapport voor via Vragen. Dan wil ik die envelop hier samen openen.'):[v+' had me een brief beloofd. Ik wist niet waar die lag.','Mijn naam staat er inderdaad op. Ik wil weten wie die brief heeft gezien.','Zit het zegel er nog op? Dat was persoonlijke post.','Ik hoopte eigenlijk dat u die envelop niet zou vinden.'][z]}
 
 
-function contradiction(i){
+function contradiction(i){if(s.v18)return '';
  let w=witness(i)
  if(!s.forensic||w.challenged||!w.follow.includes(3)||!w.follow.includes(4))return ''
  return box(tag('Beide sporen besproken')+'<p>Leg de twee vergelijkingen tegelijk voor. Je keuze wordt in het verslag vastgelegd.</p>'+btn('Laat de gast zelf vergelijken','challenge(1)')+btn('Beweer dat beide sporen passen','challenge(2)'))}
@@ -416,7 +566,7 @@ function recalled(i,n,follow){
  return 'Goed. We kunnen de brief nu samen openen.'}
  return ''}
 const traces=['Een druppel zegellak','Een verse kras','Een stukje papier','Een losse draad','Een vochtige afdruk','Een spoor van stof','Een rode verfvlek','Een vettige veeg']
-function searchRoom(){
+function searchRoom(){if(s.v18)return crypt(s.locations.indexOf(x));
 let n=s.locations.indexOf(x),a=spots[x].split('|'),slot=s.slot[x],offset=(s.seed+x)%3,order=[offset,(offset+1)%3,(offset+2)%3],h=traces[n],target=order.indexOf(slot),other=a[order[(target+1)%3]],second=a[order[(target+2)%3]]
 let clue=details[x][slot]
 return hero(x+1,'Westerhage',rooms[x])+go('‹ Alle ruimtes','rooms')+(found(n)?box(tag('Spoor veiliggesteld')+a[slot])+evidence(n)+go('Volgende ruimte','rooms'):tag('Observatie')+'<p>'+clue+'</p>'+a.map((v,j)=>s.tries.includes(3*x+j)?box(v+' · Geen spoor'):btn('Onderzoek '+v.toLowerCase(),'examine('+j+')')).join('')+(a.some((v,j)=>s.tries.includes(3*x+j))?'<p>Lees de observatie nog eens. Je kunt verder zoeken.</p>':''))
@@ -441,34 +591,39 @@ function show(page,i=0,keep=false){
 if(page=='person'&&(pg!='person'||x!=i)){pane=0;chosen=-1}
 let pos=document.querySelector('main')?.scrollTop||0;pg=page;x=i;save()
 if(pg=='board')return board()
-if(pg=='home')return home()
+if(pg=='home')return hub()
 if(['career','history','report'].includes(pg)){app.innerHTML='<header>ALIBI'+go('Menu','home')+'</header><main>'+({career,history:historyPage,report})[pg]()+'</main>';return}
 let active=({compare:'lab',room:'rooms',person:'people',accuse:'book'})[pg]||pg
-app.innerHTML='<header>ALIBI'+go('Menu','home')+'</header><main>'+content()+'</main>'+(s.end?'':'<nav>'+nav.map((v,j)=>go('<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="'+icons[j]+'"/></svg>'+labels[j],v,0,v==active?'active':'')).join('')+'</nav>')
+app.innerHTML='<header>ALIBI'+(!s.end?go('Bord','board'):'')+go('Menu','home')+'</header><main>'+content()+'</main>'+(s.end?'':'<nav>'+nav.map((v,j)=>go('<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="'+icons[j]+'"/></svg>'+labels[j],v,0,v==active?'active':'')).join('')+'</nav>')
 if(pg=='person')document.querySelector('main').className='compact'
 if(pg=='book')document.querySelector('textarea').value=s.notes
+if(s.v18&&!s.end){
+let count=eventCount()
+if(pg=='case'||pg=='lab'){s.seenNews=count;save()}
+else if(count>s.seenNews)document.querySelector('main').insertAdjacentHTML('afterbegin',go('Nieuw bericht in je dossier','case',0,'gold'))
+}
 if(keep)document.querySelector('main').scrollTop=pos
 }
 const head=(a,b)=>tag(a)+'<h1>'+b+'</h1>',grid=a=>'<div class="grid">'+a.join('')+'</div>',card=(a,b,c,page,i)=>go(img(a)+'<div>'+tag(b)+c+'</div>',page,i,'card')
 function content(){
 let n=titles.filter((_,i)=>found(i)).length
 switch(pg){
-case 'case':return hero(0,(s.day?'Dagzaak '+pretty(s.day):'Dossier '+s.id)+'  /  23.42 uur',rt()[0])+'<div class="row">'+face(s.v)+'<div>'+tag('Slachtoffer')+'<h3>'+names[s.v]+'</h3></div></div><p>Een storm heeft de brug naar het landgoed vernield. Na '+['het benefietdiner','de jaarlijkse veiling','de première van een documentaire','de besloten wijnproeverij','het jubileumconcert'][s.occasion]+' vindt de nachtportier een lichaam. Zijn noodoproep valt weg voordat hij de ruimte kan noemen.</p><p>De zes gasten zijn nog binnen. Eén van hen handelde alleen. Onderzoek acht ruimtes op het landgoed. Controleer de verklaringen en ontdek wat er morgen zou gebeuren.</p>'+go('Onderzoek het landgoed','rooms',0,'gold')+go('Ondervraag de gasten','people')+go('Open recherchebord','board')+box(tag('Voortgang')+n+' van 8 sporen gevonden · '+s.lab.length+' onderzocht')+go('Beschuldiging indienen','accuse')
+case 'case':if(s.v18)return desk();return hero(0,(s.day?'Dagzaak '+pretty(s.day):'Dossier '+s.id)+'  /  23.42 uur',rt()[0])+'<div class="row">'+face(s.v)+'<div>'+tag('Slachtoffer')+'<h3>'+names[s.v]+'</h3></div></div><p>Een storm heeft de brug naar het landgoed vernield. Na '+['het benefietdiner','de jaarlijkse veiling','de première van een documentaire','de besloten wijnproeverij','het jubileumconcert'][s.occasion]+' vindt de nachtportier een lichaam. Zijn noodoproep valt weg voordat hij de ruimte kan noemen.</p><p>De zes gasten zijn nog binnen. Eén van hen handelde alleen. Onderzoek acht ruimtes op het landgoed. Controleer de verklaringen en ontdek wat er morgen zou gebeuren.</p>'+go('Onderzoek het landgoed','rooms',0,'gold')+go('Ondervraag de gasten','people')+go('Open recherchebord','board')+box(tag('Voortgang')+n+' van 8 sporen gevonden · '+s.lab.length+' onderzocht')+go('Beschuldiging indienen','accuse')
 case 'people':return head('Zes gasten','Verhoorkamer')+grid(s.p.map((p,i)=>card('p'+p,s.flags.includes(i)?'Verdacht':s.job[i],name(i),'person',i)))
 case 'person':return interview(x)
 case 'rooms':return head(n+' van 8 sporen','Het landgoed')+'<p>Iedere ruimte bevat één bruikbaar spoor.</p>'+grid(ids(12).filter(i=>s.locations.includes(i)).map(i=>card('r'+(i+1),found(s.locations.indexOf(i))?'Gevonden':'Te onderzoeken',rooms[i],'room',i)))
 case 'room':return searchRoom()
 case 'compare':return matching(x)
-case 'lab':return head(s.lab.length+' onderzocht','Bewijskamer')+(n?ids(8).filter(found).map(evidence).join(''):go('Ga op zoek naar sporen','rooms'))+(s.forensic&&has(3)&&has(4)?box(tag('Controleer je theorie')+'<details ontoggle="if(this.open){s.hint=true;save()}"><summary>Hint uit '+rt()[1].toLowerCase()+'</summary>'+original(4)+'</details>'):'' )+'<h2>Tijdlijn</h2>'+box('20.00 · Start diner<br>'+(has(0)&&(!s.forensic||s.route%3==0)?time()+' · Overlijden<br>':'')+'23.42 · Noodoproep')+go('Open recherchebord','board')+go('Vergelijk verklaringen','book')
-case 'book':return head('Privé','Notitieboek')+go('Open recherchebord','board',0,'gold')+'<textarea placeholder="Mijn theorie…" oninput="s.notes=this.value;save()"></textarea>'+go('Beschuldiging indienen','accuse',0,'red')+'<h2>Verklaringen</h2>'+ids(6).map(i=>go(tag((s.flags.includes(i)?'★ ':'')+name(i))+([5,0,1,2,3,4,6].filter(j=>asked(i,j)).map(j=>talk(i,j)).join('<br>')||(extraLog(i)?'':'Nog niet gehoord'))+extraLog(i),'person',i)).join('')+'<details ontoggle="if(this.open){s.hint=true;save()}"><summary>Geef me een hint</summary><p>Vergelijk '+title(4)+' met het spoor uit '+title(3)+'. '+(s.forensic?'Markeer per spoor de drie overeenkomsten. Eén gast komt in beide selecties voor. Bespreek de envelop met die gast.':'Controleer daarna de garderobefoto’s en bespreek het privéarchief.')+'</p></details>'
-case 'accuse':return head('Eén poging','Jouw reconstructie')+options().map((arr,i)=>'<label>'+fields[i]+'</label><select onchange="s.ans['+i+']=this.value;save()"><option value="">Maak een keuze</option>'+arr.map((a,j)=>'<option value="'+j+'" '+(String(j)===s.ans[i]?'selected':'')+'>'+a+'</option>').join('')+'</select>').join('')+'<h2>Onderbouwing</h2>Kies twee onderzochte bewijsstukken.'+ids(8).filter(has).map(i=>'<label class="check"><input type="checkbox" '+(s.proof.includes(i)?'checked':'')+' onchange="proof(this,'+i+')"> '+title(i)+'</label>').join('')+go('Naar de bewijskamer','lab')+btn('Dien definitief in','finish()','red')
+case 'lab':if(s.v18)return head(s.lab.length+' van 8 onderzocht','Bewijskamer')+news()+go('Open recherchebord','board')+(n?ids(8).filter(found).map(evidence).join(''):go('Ga op zoek naar sporen','rooms'));return head(s.lab.length+' onderzocht','Bewijskamer')+(n?ids(8).filter(found).map(evidence).join(''):go('Ga op zoek naar sporen','rooms'))+(s.forensic&&has(3)&&has(4)?box(tag('Controleer je theorie')+'<details ontoggle="if(this.open){s.hint=true;save()}"><summary>Hint uit '+rt()[1].toLowerCase()+'</summary>'+original(4)+'</details>'):'' )+'<h2>Tijdlijn</h2>'+box('20.00 · Ontvangst<br>'+(has(0)&&(!s.forensic||s.route%3==0)?time()+' · Overlijden<br>':'')+'23.42 · Noodoproep')+go('Open recherchebord','board')+go('Vergelijk verklaringen','book')
+case 'book':return head('Privé','Notitieboek')+go('Open recherchebord','board',0,'gold')+'<textarea placeholder="Mijn theorie…" oninput="s.notes=this.value;save()"></textarea>'+go('Beschuldiging indienen','accuse',0,'red')+'<h2>Verklaringen</h2>'+ids(6).map(i=>go(tag((s.flags.includes(i)?'★ ':'')+name(i))+([5,0,1,2,3,4,6].filter(j=>asked(i,j)).map(j=>talk(i,j)).join('<br>')||(extraLog(i)?'':'Nog niet gehoord'))+extraLog(i),'person',i)).join('')+'<details ontoggle="if(this.open){s.hint=true;save()}"><summary>Geef me een hint</summary><p>Vergelijk '+title(4)+' met het spoor uit '+title(3)+'. '+(s.v18?'Sluit alleen afwijkende monsters uit. Gebruik het gesprek voor de tijd van de aanval, corrigeer de cameraklok en vergelijk de twee personen op dat beeld met de resterende gasten. Lees ook de berichten in het dossier.'+(s.moved?' De sporen op de kleding passen bij één ruimte op het landgoed.':''):s.forensic?'Markeer per spoor de drie overeenkomsten. Eén gast komt in beide selecties voor. Bespreek de envelop met die gast.':'Vergelijk daarna de verklaringen en bespreek het privéarchief.')+'</p></details>'
+case 'accuse':return head('Eén poging','Jouw reconstructie')+options().map((arr,i)=>'<label>'+fields[i]+'</label><select onchange="s.ans['+i+']=this.value;save()"><option value="">Maak een keuze</option>'+arr.map((a,j)=>'<option value="'+j+'" '+(String(j)===s.ans[i]?'selected':'')+'>'+a+'</option>').join('')+'</select>').join('')+'<h2>Onderbouwing</h2>Kies '+(s.v18?'drie':'twee')+' onderzochte bewijsstukken.'+ids(8).filter(has).map(i=>'<label class="check"><input type="checkbox" '+(s.proof.includes(i)?'checked':'')+' onchange="proof(this,'+i+')"> '+title(i)+'</label>').join('')+go('Naar de bewijskamer','lab')+btn('Dien definitief in','finish()','red')
 case 'end':{
 let key=[s.k,s.w,s.m[s.k],s.r,s.t],score=key.filter((a,i)=>a==s.ans[i]).length
-return head(score+' van 5 juist',score==5?'Zaak opgelost':s.ans[0]==s.k?'Dader gevonden':'Verkeerde verdachte')+'<div class="row">'+face(s.p[s.k])+'<div>'+tag('Dader')+name(s.k)+'</div></div><p>Om '+time()+' uur doodde '+name(s.k)+' '+names[s.v]+' in de '+room().toLowerCase()+'. Het wapen was een '+weapons[s.w].toLowerCase()+'. De aanleiding was '+motives[s.m[s.k]].toLowerCase()+'.</p>'+box(tag('Bekentenis')+conf[s.m[s.k]].replace('onze gastheer of gastvrouw',names[s.v]))+options().map((a,i)=>box(tag(fields[i])+a[key[i]]+(key[i]==s.ans[i]?' ✓':'<br>Jij koos '+a[s.ans[i]]))).join('') +reward(db.history.find(h=>h.serial==s.record))+'<h2>Speurwerk</h2>'+box((n-(s.tries.length-n>0?new Set(s.tries.filter(q=>q%3!=s.slot[Math.floor(q/3)]&&found(s.locations.indexOf(Math.floor(q/3)))).map(q=>Math.floor(q/3))).size:0))+' van 8 ruimtes in één keer goed')+'<h2>Doorslaggevend bewijs</h2>'+box(result(4)+' '+result(3)+' Alleen bij '+name(s.k)+' komen beide sporen samen. '+([3,4].every(i=>s.proof.includes(i))?'Je koos beide doorslaggevende stukken.':'De combinatie van '+title(3)+' en '+title(4)+' gaf de doorslag.'))+(s.forensic?box(tag('Tijdreconstructie')+['Het horloge registreerde het overlijden om '+time()+'.','Het camerabeeld van '+stamp(-1)+' is één minuut voor de aanval gemaakt.','Het telefoongesprek begon om '+stamp(-4)+', vier minuten voor de aanval.'][s.route%3]):'')+'<h2>Wat de anderen verborgen</h2>'+ids(6).filter(i=>i!=s.k).map(i=>box(tag(name(i))+s.secret[i]+(s.falsehood.includes(i)?' '+conf[s.m[i]]:''))).join('')+btn('Nieuwe zaak','start()','gold')}
+return head(score+' van 5 juist',score==5?'Zaak opgelost':s.ans[0]==s.k?'Dader gevonden':'Verkeerde verdachte')+'<div class="row">'+face(s.p[s.k])+'<div>'+tag('Dader')+name(s.k)+'</div></div><p>Om '+time()+' uur doodde '+name(s.k)+' '+names[s.v]+' in '+where(s.r)+'. Het wapen was '+(s.w==17?'':'een ')+weapons[s.w].toLowerCase()+'. De aanleiding was '+motives[s.m[s.k]].toLowerCase()+'.</p>'+box(tag('Bekentenis')+conf[s.m[s.k]].replace('onze gastheer of gastvrouw',names[s.v]))+options().map((a,i)=>box(tag(fields[i])+a[key[i]]+(key[i]==s.ans[i]?' ✓':'<br>Jij koos '+a[s.ans[i]]))).join('') +reward(db.history.find(h=>h.serial==s.record))+'<h2>Speurwerk</h2>'+box((n-(s.tries.length-n>0?new Set(s.tries.filter(q=>q%3!=s.slot[Math.floor(q/3)]&&found(s.locations.indexOf(Math.floor(q/3)))).map(q=>Math.floor(q/3))).size:0))+' van 8 ruimtes in één keer goed')+'<h2>Doorslaggevend bewijs</h2>'+(s.v18?explain():box(result(4)+' '+result(3)+' Alleen bij '+name(s.k)+' komen beide sporen samen. '+([3,4].every(i=>s.proof.includes(i))?'Je koos beide doorslaggevende stukken.':'De combinatie van '+title(3)+' en '+title(4)+' gaf de doorslag.')))+(!s.v18&&s.forensic?box(tag('Tijdreconstructie')+['Het horloge registreerde het overlijden om '+time()+'.','Het camerabeeld van '+stamp(-1)+' is één minuut voor de aanval gemaakt.','Het telefoongesprek begon om '+stamp(-4)+', vier minuten voor de aanval.'][s.route%3]):'')+'<h2>Wat de anderen verborgen</h2>'+ids(6).filter(i=>i!=s.k).map(i=>box(tag(name(i))+s.secret[i]+(s.falsehood.includes(i)?' '+conf[s.m[i]]:''))).join('')+btn('Nieuwe zaak','start()','gold')}
 }}
-const fields=['Dader','Wapen','Motief','Plaats','Tijdstip'],options=()=>[ids(6).map(name),weapons,motives,rooms,times]
-function proof(el,i){if(el.checked&&s.proof.length==2){el.checked=false;return} s.proof=el.checked?[...s.proof,i]:s.proof.filter(a=>a!=i);save()}
-function finish(){if(s.ans.includes('')||s.proof.length!=2)return alert('Vul alle vijf antwoorden in en kies twee bewijsstukken.');if(confirm('Zaak sluiten en oplossing bekijken?')){record();show('end')}}
+const fields=['Dader','Wapen','Motief','Plaats','Tijdstip'],options=()=>[ids(6).map(name),weapons,motives,rooms,s.clock||times]
+function proof(el,i){if(el.checked&&s.proof.length==(s.v18?3:2)){el.checked=false;return alert('Je hebt al '+(s.v18?'drie':'twee')+' bewijsstukken gekozen. Haal er eerst één weg.')} s.proof=el.checked?[...s.proof,i]:s.proof.filter(a=>a!=i);save()}
+function finish(){if(s.ans.includes('')||s.proof.length!=(s.v18?3:2))return alert('Vul alle vijf antwoorden in en kies het gevraagde aantal bewijsstukken.');if(confirm('Zaak sluiten en oplossing bekijken?')){record();show('end')}}
 function cast(){
 const men=[[4,16,21,28,29],[0,12,17,24,25],[1,9,20],[5,32,33,36,40,44,45],[8,13,37,41]]
 const women=[[2,14,30,38],[3,7,19,22,27,31],[6,18,23,34,46],[10,15,39,43,47],[11,26,35,42]]
@@ -539,7 +694,7 @@ let i=+k.slice(1)
 if(k[0]=='m')return memo(k)
 let body='<h2>'+safe(caption(k))+'</h2>'
 if(k[0]=='p'){body=face(s.p[i])+body+tag(s.job[i])+
-btn('Markeer als verdacht','status('+i+',1)','gold')+btn('Voorlopig uitsluiten','status('+i+',2)')+btn('Markering wissen','status('+i+',0)')+([5,0,1,2,3,4,6].filter(j=>asked(i,j)).map(j=>box(tag(questions[j])+talk(i,j))).join('')||(extraLog(i)?'':'<p>Nog geen verklaring.</p>'))+extraLog(i)+go('Naar verhoor','person',i)}
+btn('Markeer als verdacht','status('+i+',1)','gold')+btn('Voorlopig uitsluiten','status('+i+',2)')+btn('Markering wissen','status('+i+',0)')+([5,0,1,2,3,4,6].filter(j=>asked(i,j)).map(j=>box(tag(question(j))+talk(i,j))).join('')||(extraLog(i)?'':'<p>Nog geen verklaring.</p>'))+extraLog(i)+go('Naar verhoor','person',i)}
 else if(k[0]=='e')body+=tag(rooms[s.locations[i]])+(has(i)?box(result(i))+(s.forensic&&[3,4].includes(i)?go('Vergelijk sporen','compare',i):go('Open bewijskamer','lab')):btn('Laat onderzoeken','s.lab.push('+i+');updateBoard();detail("'+k+'")','gold'))
 else body=face(s.v)+body+tag('Slachtoffer')+(has(0)?box(result(0)):'')+(has(2)?box(result(2)):'')
 popup(body+btn('Verbind met…','el("pop").close();mode=true;first="'+k+'";draw()'))}
